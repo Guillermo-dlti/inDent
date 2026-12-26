@@ -7,7 +7,7 @@
     "dev": "react-router dev",
     "build": "react-router build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "npx --yes serve build/client"
   },
   "dependencies": {
     "@fontsource-variable/figtree": "^6.0.0",
