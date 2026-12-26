@@ -45,10 +45,10 @@ Siete etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y v
 
 ## 5. feat/doctora
 **Objetivo:** página de la doctora.
-- [ ] Portada con retrato y pieza violeta
-- [ ] Forma de atender
-- [ ] Formación
-- [ ] Fotos y cierre
+- [x] Portada con retrato y pieza violeta
+- [x] Forma de atender
+- [x] Formación
+- [x] Fotos y cierre
 
 **Terminado cuando:** coincide con las capturas.
 
