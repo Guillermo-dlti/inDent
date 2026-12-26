@@ -1,3 +1,9 @@
+import SimplePage from '../components/layout/SimplePage'
+
 export default function Privacy() {
-  return <h1>Aviso de privacidad</h1>
+  return (
+    <SimplePage title="Aviso de privacidad">
+      <p>[TEXTO PENDIENTE]</p>
+    </SimplePage>
+  )
 }

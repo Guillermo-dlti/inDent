@@ -1,1 +1,75 @@
 @import 'tailwindcss';
+@import '@fontsource-variable/gabarito';
+@import '@fontsource-variable/figtree';
+
+@theme {
+  --font-titulo: 'Gabarito Variable', sans-serif;
+  --font-texto: 'Figtree Variable', sans-serif;
+
+  --color-noche: #2c0829;
+  --color-aqua: #6bb6b7;
+  --color-aqua-claro: #a4d8d8;
+  --color-aqua-foto: #a5d3d3;
+  --color-aqua-foto-medio: #8cc6c7;
+  --color-lila: #ebdded;
+  --color-lila-claro: #f1e4f2;
+  --color-lila-texto: #e8d6ea;
+  --color-lila-medio: #cdb1d2;
+  --color-lila-linea: #d3bbd7;
+  --color-lila-linea-media: #c6a5cb;
+  --color-lila-borde: #9a7a9e;
+  --color-magenta: #9c2482;
+  --color-morado: #7a1c71;
+  --color-morado-oscuro: #4a0e44;
+  --color-tinta-suave: #5c4560;
+}
+
+@layer base {
+  body {
+    background: var(--color-noche);
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-titulo);
+    font-weight: 500;
+  }
+
+  h1,
+  h2 {
+    letter-spacing: -0.025em;
+  }
+
+  a {
+    color: var(--color-morado);
+  }
+
+  a:hover {
+    color: var(--color-morado-oscuro);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-foco, var(--color-morado));
+    outline-offset: 4px;
+  }
+
+  /* Destino del enlace para saltar al contenido: no es un control. */
+  main:focus {
+    outline: none;
+  }
+}
+
+/* Ancho de contenido del diseño: 1328px con 24px a cada lado. */
+@utility contenido {
+  max-width: 1328px;
+  margin-inline: auto;
+  padding-inline: 24px;
+}
+
+/* Franja oscura: texto blanco y foco aqua, que sobre claro no contrasta. */
+@utility franja-noche {
+  --color-foco: var(--color-aqua);
+  background: var(--color-noche);
+  color: #fff;
+}
