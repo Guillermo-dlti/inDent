@@ -54,9 +54,9 @@ Siete etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y v
 
 ## 6. feat/contacto
 **Objetivo:** página de contacto.
-- [ ] Motivos de contacto y armado del enlace de WhatsApp
-- [ ] Portada: el motivo elegido cambia mensaje y nota; sin número, botón deshabilitado
-- [ ] Cómo llegar, mapa y pie
+- [x] Motivos de contacto y armado del enlace de WhatsApp
+- [x] Portada: el motivo elegido cambia mensaje y nota; sin número, botón deshabilitado
+- [x] Cómo llegar, mapa y pie
 
 **Terminado cuando:** coincide con las capturas y el enlace de WhatsApp sale bien codificado.
 
