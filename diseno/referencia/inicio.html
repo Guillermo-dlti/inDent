@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<title>inDent, propuesta D</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;500;600&family=Figtree:wght@400;500;600&display=swap">
+<style>
+body{margin:0;background:#2C0829}
+a{color:#7A1C71}a:hover{color:#4A0E44}
+a:focus-visible{outline:3px solid #6BB6B7;outline-offset:4px}
+.nav:hover{color:#A4D8D8!important}
+.serv:hover{color:#7A1C71!important}
+.boton:hover{background:#A4D8D8!important;color:#2C0829}
+.capa{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+@keyframes llega-v{from{transform:translate(-34%,-22%) rotate(-24deg)}}
+@keyframes llega-m{from{transform:translate(30%,-26%) rotate(20deg)}}
+@keyframes llega-a{from{transform:translate(-70%,60%) rotate(-38deg)}}
+@keyframes llega-l{from{transform:translate(80%,42%) rotate(34deg)}}
+.v{animation:llega-v 1.5s cubic-bezier(.16,.9,.2,1)}
+.m{animation:llega-m 1.5s cubic-bezier(.16,.9,.2,1)}
+.q{animation:llega-a 1.7s cubic-bezier(.16,.9,.2,1)}
+.l{animation:llega-l 1.7s cubic-bezier(.16,.9,.2,1)}
+@media (prefers-reduced-motion: reduce){.v,.m,.q,.l{animation:none}.capa{transition:none;transform:none!important}}
+</style>
+</head>
+<body>
+<div style="font-family: Figtree, sans-serif; color: #2C0829; background: #ffffff; font-size: 18px; line-height: 1.55; overflow: hidden">
+
+<div id="hero" style="background: #2C0829; color: #ffffff">
+<header style="position: relative; z-index: 2; max-width: 1328px; margin: 0 auto; box-sizing: border-box; padding-left: 24px; padding-right: 24px; padding-top: 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px">
+<a href="inicio.html" aria-label="inDent, ir al inicio" style="display: block"><img src="../imagenes/logo-blanco.png" alt="inDent, Odontología Integral" style="width: 160px; height: auto; display: block"></a>
+<nav aria-label="Principal" style="display: flex; flex-wrap: wrap; gap: 0 32px; font-weight: 500"><a class="nav" href="servicios.html" style="color: #ffffff; text-decoration: none; padding: 11px 0; ">Servicios</a><a class="nav" href="doctora.html" style="color: #ffffff; text-decoration: none; padding: 11px 0; ">La doctora</a><a class="nav" href="contacto.html" style="color: #ffffff; text-decoration: none; padding: 11px 0; ">Contacto</a></nav>
+</header>
+<section style="max-width: 1328px; box-sizing: border-box; margin: 0 auto; padding: 20px 24px 72px; display: flex; flex-wrap: wrap; align-items: center; gap: 24px 0">
+<div style="flex: 1 1 340px; min-width: 0; position: relative; z-index: 1">
+<h1 style="margin: 0 0 28px; font-family: Gabarito, sans-serif; font-weight: 500; font-size: clamp(54px, 7.3vw, 106px); line-height: 0.95; letter-spacing: -0.028em">Una sonrisa que se sienta tuya</h1>
+<p style="margin: 0 0 36px; font-size: 21px; line-height: 1.5; max-width: 22em; color: #E8D6EA">Odontología integral con atención personalizada, para que te sientas en confianza desde la primera visita.</p>
+<a class="boton" href="contacto.html" style="display: inline-block; background: #6BB6B7; color: #2C0829; text-decoration: none; font-weight: 600; font-size: 19px; padding: 17px 30px; border-radius: 999px">Agendar cita</a>
+</div>
+<div style="flex: 1.2 1 340px; min-width: 0">
+<div role="img" aria-label="Las cuatro piezas del logo de inDent, en volumen" style="position: relative; width: 100%; aspect-ratio: 315 / 335">
+<div class="capa" style="position: absolute; left: 0.95%; top: 14.6%; width: 49.8%"><img class="v" src="../imagenes/pieza-violeta.webp" alt="" style="display: block; width: 100%; height: auto"></div>
+<div class="capa" style="position: absolute; left: 31.4%; top: 1.2%; width: 67.6%"><img class="m" src="../imagenes/pieza-magenta.webp" alt="" style="display: block; width: 100%; height: auto"></div>
+<div class="capa" style="position: absolute; left: 35.6%; top: 70.7%; width: 23.5%"><img class="q" src="../imagenes/pieza-aqua.webp" alt="" style="display: block; width: 100%; height: auto"></div>
+<div class="capa" style="position: absolute; left: 65.7%; top: 53.4%; width: 25.1%"><img class="l" src="../imagenes/pieza-lila.webp" alt="" style="display: block; width: 100%; height: auto"></div>
+</div>
+</div>
+</section>
+</div>
+
+<main>
+<section id="servicios" style="max-width: 1328px; box-sizing: border-box; margin: 0 auto; padding: 128px 24px; display: flex; flex-wrap: wrap; gap: 48px 96px">
+<div style="flex: 1 1 320px; min-width: 0; "><h2 style="margin: 0 0 28px; font-family: Gabarito, sans-serif; font-weight: 500; font-size: clamp(42px, 5vw, 72px); line-height: 1; letter-spacing: -0.025em; text-wrap: balance">De una limpieza a una sonrisa nueva</h2><a href="servicios.html" style="font-weight: 600; font-size: 19px; text-underline-offset: 5px">Ver qué incluye cada uno</a></div>
+<div style="flex: 1.5 1 340px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 44px 56px">
+<div><h3 style="font-family: Gabarito, sans-serif; font-weight: 500; font-size: 28px; line-height: 1.15; margin: 0 0 8px"><a class="serv" href="servicios.html" style="color: #2C0829; text-decoration: none">Limpieza dental</a></h3><p style="margin: 0; color: #5C4560">Retiramos sarro y placa, y revisamos cómo están tus encías.</p></div>
+<div><h3 style="font-family: Gabarito, sans-serif; font-weight: 500; font-size: 28px; line-height: 1.15; margin: 0 0 8px"><a class="serv" href="servicios.html" style="color: #2C0829; text-decoration: none">Resinas</a></h3><p style="margin: 0; color: #5C4560">Reparamos caries y fracturas pequeñas con material del color de tu diente.</p></div>
+<div><h3 style="font-family: Gabarito, sans-serif; font-weight: 500; font-size: 28px; line-height: 1.15; margin: 0 0 8px"><a class="serv" href="servicios.html" style="color: #2C0829; text-decoration: none">Blanqueamiento</a></h3><p style="margin: 0; color: #5C4560">Aclaramos el tono de tus dientes con supervisión de la doctora.</p></div>
+<div><h3 style="font-family: Gabarito, sans-serif; font-weight: 500; font-size: 28px; line-height: 1.15; margin: 0 0 8px"><a class="serv" href="servicios.html" style="color: #2C0829; text-decoration: none">Ortodoncia</a></h3><p style="margin: 0; color: #5C4560">Alineamos tus dientes y corregimos la forma en que muerdes.</p></div>
+<div><h3 style="font-family: Gabarito, sans-serif; font-weight: 500; font-size: 28px; line-height: 1.15; margin: 0 0 8px"><a class="serv" href="servicios.html" style="color: #2C0829; text-decoration: none">Diseño de sonrisa</a></h3><p style="margin: 0; color: #5C4560">Planeamos forma, tamaño y color para que vayan con tu cara.</p></div>
+<div><h3 style="font-family: Gabarito, sans-serif; font-weight: 500; font-size: 28px; line-height: 1.15; margin: 0 0 8px"><a class="serv" href="servicios.html" style="color: #2C0829; text-decoration: none">Rehabilitación oral</a></h3><p style="margin: 0; color: #5C4560">Recuperamos dientes perdidos o muy dañados para que vuelvas a comer bien.</p></div>
+</div>
+</section>
+
+<section id="doctora" style="position: relative; z-index: 1; background: #EBDDED; display: flex; flex-wrap: wrap; align-items: stretch">
+<div style="flex: 1.25 1 340px; min-width: 0; position: relative">
+<div data-picture-slot style="width: 100%; height: 100%; min-height: clamp(420px, 52vw, 760px); background: #CDB1D2; display: flex; align-items: center; justify-content: center">Foto grande de la doctora con un paciente</div>
+<img src="../imagenes/pieza-violeta.webp" alt="" style="position: absolute; right: -9%; bottom: -7%; width: 27%; height: auto; transform: rotate(14deg); pointer-events: none">
+</div>
+<div style="flex: 1 1 340px; min-width: 0; box-sizing: border-box; padding: 88px clamp(24px, 5vw, 80px) 88px clamp(24px, 9vw, 136px); display: flex; flex-direction: column; justify-content: center">
+<h2 style="margin: 0 0 24px; font-family: Gabarito, sans-serif; font-weight: 500; font-size: clamp(40px, 4.2vw, 60px); line-height: 1; letter-spacing: -0.025em">Te atiende la doctora [NOMBRE]</h2>
+<p style="margin: 0 0 20px; font-size: 20px">Antes de empezar te explica qué encontró, qué opciones tienes y cuánto cuesta cada una. Tú decides con calma.</p>
+<p style="margin: 0 0 28px">[UNIVERSIDAD Y ESPECIALIDAD]<br>Cédula profesional [NÚMERO]</p>
+<a href="doctora.html" style="font-weight: 600; font-size: 19px; text-underline-offset: 5px">Conoce a la doctora</a>
+</div>
+</section>
+
+<section id="consultorio" style="background: #6BB6B7">
+<div style="max-width: 1328px; margin: 0 auto; box-sizing: border-box; padding-left: 24px; padding-right: 24px; padding-top: 112px; padding-bottom: 112px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px 88px">
+<div style="flex: 1 1 320px; min-width: 0">
+<h2 style="margin: 0 0 20px; font-family: Gabarito, sans-serif; font-weight: 500; letter-spacing: -0.025em; font-size: clamp(40px, 4.2vw, 60px); line-height: 1; text-wrap: balance">Conoce el consultorio antes de venir</h2>
+<p style="margin: 0; font-size: 20px; max-width: 24em">Mira dónde te vamos a atender, para que el primer día ya te resulte familiar.</p>
+</div>
+<div style="flex: 1.7 1 340px; min-width: 0; position: relative"><div data-picture-slot style="width: 100%; aspect-ratio: 3 / 2; background: #A5D3D3; display: flex; align-items: center; justify-content: center">Foto del consultorio</div>
+<img src="../imagenes/pieza-lila.webp" alt="" style="position: absolute; left: -7%; bottom: -13%; width: 15%; height: auto; transform: rotate(-12deg); pointer-events: none"></div>
+</div>
+</section>
+
+<section style="position: relative; background: #2C0829; color: #ffffff; overflow: hidden">
+<img src="../imagenes/pieza-magenta.webp" alt="" style="position: absolute; right: -8%; top: -24%; width: 46%; transform: rotate(-16deg); height: auto; pointer-events: none">
+<div style="position: relative; max-width: 1328px; margin: 0 auto; box-sizing: border-box; padding-left: 24px; padding-right: 24px; padding-top: 128px; padding-bottom: 88px">
+<h2 style="margin: 0 0 40px; font-family: Gabarito, sans-serif; font-weight: 500; letter-spacing: -0.025em; font-size: clamp(48px, 6.2vw, 90px); line-height: 0.97; max-width: 8.6em">Agenda tu cita por WhatsApp</h2>
+<a class="boton" href="contacto.html" style="display: inline-block; background: #6BB6B7; color: #2C0829; text-decoration: none; font-weight: 600; font-size: 19px; padding: 17px 30px; border-radius: 999px">Agendar cita</a>
+</div>
+<footer style="max-width: 1328px; margin: 0 auto; box-sizing: border-box; padding-left: 24px; padding-right: 24px; position: relative; padding-top: 32px; padding-bottom: 40px; color: #ffffff"><div style="max-width: 860px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 28px 40px"><div><strong>Dirección</strong><br>[CALLE, NÚMERO, COLONIA]</div><div><strong>Horario</strong><br>[DÍAS Y HORAS]</div><div><strong>Teléfono</strong><br>[TELÉFONO]</div></div><p style="margin: 36px 0 0"><a href="#aviso" style="color: #ffffff; text-underline-offset: 4px">Aviso de privacidad</a></p></footer>
+</section>
+</main>
+</div>
+
+<script>
+(()=>{const z=document.getElementById('hero'),c=[...document.querySelectorAll('.capa')],k=[[-16,-1.5],[22,1.5],[-34,-4],[38,4]];
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+const p=(x,y)=>c.forEach((e,i)=>e.style.transform=`translate(${x*k[i][0]}px,${y*k[i][0]}px) rotate(${x*k[i][1]}deg)`);
+z.onmousemove=e=>{const r=z.getBoundingClientRect();p((e.clientX-r.left)/r.width*2-1,(e.clientY-r.top)/r.height*2-1)};z.onmouseleave=()=>p(0,0)})()
+</script>
+</body>
+</html>
