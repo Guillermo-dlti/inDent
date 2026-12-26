@@ -1,5 +1,8 @@
+import FaqItem from '../components/ui/FaqItem'
 import Piece from '../components/ui/Piece'
 import ServiceItem from '../components/ui/ServiceItem'
+import SplitSection from '../components/ui/SplitSection'
+import { faqs } from '../data/faqs'
 import { services } from '../data/services'
 
 export default function Services() {
@@ -32,6 +35,19 @@ export default function Services() {
           />
         ))}
       </section>
+      <SplitSection
+        title="Lo que casi todos preguntan"
+        className="bg-lila py-28"
+      >
+        {faqs.map(({ question, answer }, i) => (
+          <FaqItem
+            key={question}
+            question={question}
+            answer={answer}
+            open={i === 0}
+          />
+        ))}
+      </SplitSection>
     </main>
   )
 }
