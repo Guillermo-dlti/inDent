@@ -11,3 +11,4 @@
 - **robots.txt siempre permite rastrear.** Si se bloqueara, los buscadores no podrían leer el `noindex`.
 - **Canonical, sitemap, datos de Dentist e imagen para compartir necesitan `url`.** Con `url: null` se omiten, porque exigen direcciones completas y reales. El horario no va en los datos de Dentist porque schema.org pide un formato propio.
 - **`404.html` se genera al compilar y `vercel.json` publica `build/client` como sitio estático.** Así una dirección inexistente responde con la página 404 y código 404. Falta confirmarlo en Vercel.
+- **En /servicios la pieza magenta es más chica y sale un poco por la derecha hasta 480 px.** En la referencia su punta tocaba el título en celular; de 481 px en adelante queda igual.

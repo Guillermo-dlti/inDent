@@ -19,7 +19,7 @@ export default function Services() {
             <Piece
               name="magenta"
               loading="eager"
-              className="absolute top-0 right-6 w-[42%]"
+              className="absolute top-0 right-6 w-[42%] max-[481px]:-right-3 max-[481px]:w-[34%]"
             />
             <h1 className="relative mb-6 text-[clamp(56px,8.6vw,124px)] leading-[0.92]">
               Servicios
