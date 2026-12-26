@@ -1,4 +1,6 @@
 import Piece from '../components/ui/Piece'
+import ServiceItem from '../components/ui/ServiceItem'
+import { services } from '../data/services'
 
 export default function Services() {
   return (
@@ -18,6 +20,17 @@ export default function Services() {
             vemos en la revisión.
           </p>
         </div>
+      </section>
+      <section className="contenido pt-24 pb-18">
+        {services.map(({ id, name, description, goodFor }) => (
+          <ServiceItem
+            key={id}
+            id={id}
+            name={name}
+            description={description}
+            goodFor={goodFor}
+          />
+        ))}
       </section>
     </main>
   )
