@@ -15,12 +15,12 @@ Siete etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y v
 
 ## 2. feat/base-visual
 **Objetivo:** todo lo que comparten las páginas.
-- [ ] Colores y fuentes como tokens en `@theme`
-- [ ] Imágenes del diseño en src/assets
-- [ ] Datos del consultorio en src/data/site.js, con lo que falta en null
-- [ ] Componentes de interfaz: Piece, PhotoSlot, Button y SplitSection
-- [ ] Encabezado, pie y cierre
-- [ ] Aviso de privacidad (pendiente) y página 404
+- [x] Colores y fuentes como tokens en `@theme`
+- [x] Imágenes del diseño en src/assets
+- [x] Datos del consultorio en src/data/site.js, con lo que falta en null
+- [x] Componentes de interfaz: Piece, PhotoSlot, Button y SplitSection
+- [x] Encabezado, pie y cierre
+- [x] Aviso de privacidad (pendiente) y página 404
 
 **Terminado cuando:** encabezado, cierre y pie coinciden con las capturas.
 
