@@ -53,6 +53,11 @@
     outline: 3px solid var(--color-foco, var(--color-morado));
     outline-offset: 4px;
   }
+
+  /* Destino del enlace para saltar al contenido: no es un control. */
+  main:focus {
+    outline: none;
+  }
 }
 
 /* Ancho de contenido del diseño: 1328px con 24px a cada lado. */
