@@ -62,11 +62,11 @@ Siete etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y v
 
 ## 7. feat/seo-accesibilidad
 **Objetivo:** dejar el sitio listo para publicarse.
-- [ ] Título, descripción y Open Graph por página; noindex mientras `publicado` sea false
-- [ ] Con `publicado: true`: canonical, sitemap y datos estructurados de Dentist
-- [ ] robots.txt, favicon y 404.html
-- [ ] Revisión de teclado, foco, contraste, movimiento reducido y anchos de 360 a 1920 px
-- [ ] README.md y CLAUDE.md
-- [ ] Verificación final de todas las páginas
+- [x] Título, descripción y Open Graph por página; noindex mientras `publicado` sea false
+- [x] Con `publicado: true`: canonical, sitemap y datos estructurados de Dentist
+- [x] robots.txt, favicon y 404.html
+- [x] Revisión de teclado, foco, contraste, movimiento reducido y anchos de 360 a 1920 px
+- [x] README.md y CLAUDE.md
+- [x] Verificación final de todas las páginas
 
 **Terminado cuando:** lint y build pasan, cada ruta tiene HTML con contenido real y no hay diferencias con las capturas.

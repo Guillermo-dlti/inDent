@@ -1,16 +1,43 @@
-# React + Vite
+# inDent
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Sitio web del consultorio dental inDent, Odontología Integral. React, React Router (páginas prerenderizadas), Vite y Tailwind CSS v4.
 
-Currently, two official plugins are available:
+## Verlo en la computadora
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Necesita Node 22.22 o más reciente.
 
-## React Compiler
+```sh
+npm install
+npm run dev
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Abre http://localhost:5173.
 
-## Expanding the ESLint configuration
+| Comando | Qué hace |
+|---|---|
+| `npm run dev` | Servidor de desarrollo |
+| `npm run build` | Compila el sitio en `build/client` |
+| `npm run preview` | Muestra el sitio compilado en http://localhost:3000 (descarga `serve` la primera vez) |
+| `npm run lint` | Revisa el código |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Completar los datos
+
+Todo lo que se ve entre [CORCHETES] falta. Se llena en `src/data`:
+
+- `site.js`: doctora, dirección, horario, teléfono, WhatsApp, Instagram, estacionamiento, formas de pago, atención a niños, mapa y URL del sitio.
+- `education.js`: formación de la doctora.
+- `photos.js`: fotos. Los archivos van en `src/assets`.
+
+El texto del aviso de privacidad va en `src/pages/Privacy.jsx`.
+
+## Publicar
+
+Mientras `publicado` sea `false` en `site.js`, los buscadores no indexan el sitio. Cuando los datos estén completos, pon `url` y cambia `publicado` a `true`: se quita el `noindex` y se agregan canonical, sitemap y datos estructurados.
+
+Vercel publica desde `main` con la configuración de `vercel.json`.
+
+## Documentos
+
+- `diseno/`: diseño de referencia.
+- `docs/PLAN.md`: etapas de construcción.
+- `docs/DECISIONES.md`: decisiones técnicas y su motivo.

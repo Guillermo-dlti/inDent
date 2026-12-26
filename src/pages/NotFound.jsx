@@ -1,6 +1,13 @@
 import { Link } from 'react-router'
 import SimplePage from '../components/layout/SimplePage'
 import Button from '../components/ui/Button'
+import { noindex } from '../data/seo'
+import { site } from '../data/site'
+
+export const meta = () => [
+  { title: `Página no encontrada | ${site.nombre}` },
+  noindex,
+]
 
 export default function NotFound() {
   return (
