@@ -22,6 +22,34 @@
   --color-morado: #7a1c71;
   --color-morado-oscuro: #4a0e44;
   --color-tinta-suave: #5c4560;
+
+  --ease-pieza: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  --animate-llega-violeta: llega-violeta 1.5s cubic-bezier(0.16, 0.9, 0.2, 1);
+  --animate-llega-magenta: llega-magenta 1.5s cubic-bezier(0.16, 0.9, 0.2, 1);
+  --animate-llega-aqua: llega-aqua 1.7s cubic-bezier(0.16, 0.9, 0.2, 1);
+  --animate-llega-lila: llega-lila 1.7s cubic-bezier(0.16, 0.9, 0.2, 1);
+
+  @keyframes llega-violeta {
+    from {
+      transform: translate(-34%, -22%) rotate(-24deg);
+    }
+  }
+  @keyframes llega-magenta {
+    from {
+      transform: translate(30%, -26%) rotate(20deg);
+    }
+  }
+  @keyframes llega-aqua {
+    from {
+      transform: translate(-70%, 60%) rotate(-38deg);
+    }
+  }
+  @keyframes llega-lila {
+    from {
+      transform: translate(80%, 42%) rotate(34deg);
+    }
+  }
 }
 
 @layer base {
