@@ -1,6 +1,5 @@
-import ContactDetails from '../components/layout/ContactDetails'
+import LocationSection from '../components/contact/LocationSection'
 import SimpleFooter from '../components/layout/SimpleFooter'
-import MapSlot from '../components/ui/MapSlot'
 import MessageBuilder from '../components/ui/MessageBuilder'
 import Piece from '../components/ui/Piece'
 import { pages } from '../data/pages'
@@ -25,26 +24,7 @@ export default function Contact() {
             <MessageBuilder />
           </div>
         </section>
-        <section className="flex flex-wrap bg-lila">
-          <div className="min-w-0 flex-[1_1_340px] py-24 pr-[clamp(24px,5vw,72px)] pl-[max(24px,calc((100vw-1328px)/2+24px))]">
-            <h2 className="mb-9 text-[clamp(40px,4.6vw,66px)] leading-none">
-              Cómo llegar
-            </h2>
-            <ContactDetails
-              fields={[
-                'direccion',
-                'horario',
-                'telefono',
-                'instagram',
-                'estacionamiento',
-              ]}
-              className="grid gap-5.5"
-            />
-          </div>
-          <div className="min-w-0 flex-[1.5_1_340px]">
-            <MapSlot />
-          </div>
-        </section>
+        <LocationSection />
       </main>
       <SimpleFooter />
     </>
