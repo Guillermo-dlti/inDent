@@ -1,6 +1,7 @@
 import PhotoSlot from '../components/ui/PhotoSlot'
 import Piece from '../components/ui/Piece'
 import SplitSection from '../components/ui/SplitSection'
+import { education } from '../data/education'
 import { photos } from '../data/photos'
 import { oPendiente, site } from '../data/site'
 
@@ -49,6 +50,25 @@ export default function Doctor() {
             'Aquí van tres o cuatro líneas escritas por ella: por qué eligió esta profesión y cómo le gusta tratar a sus pacientes.',
           )}
         </p>
+      </SplitSection>
+      <SplitSection title="Formación" className="bg-lila py-26">
+        <dl className="grid gap-6 text-[21px] leading-[1.4]">
+          {education.map(({ year, title, school, pending }) => (
+            <div
+              key={pending.title}
+              className="grid grid-cols-[110px_minmax(0,1fr)] gap-6"
+            >
+              <dt className="font-semibold text-morado">
+                {oPendiente(year, 'AÑO')}
+              </dt>
+              <dd>
+                {oPendiente(title, pending.title)}
+                <br />
+                {oPendiente(school, pending.school)}
+              </dd>
+            </div>
+          ))}
+        </dl>
       </SplitSection>
     </main>
   )
