@@ -24,7 +24,7 @@ Abre http://localhost:5173.
 
 Todo lo que se ve entre [CORCHETES] falta. Se llena en `src/data`:
 
-- `site.js`: doctora, dirección, horario, teléfono, WhatsApp, Instagram, estacionamiento, formas de pago, atención a niños, mapa y URL del sitio.
+- `site.js`: doctora, número de consultorio, horario, teléfono, WhatsApp, Instagram, estacionamiento, formas de pago, atención a niños y URL del sitio.
 - `education.js`: formación de la doctora.
 - `photos.js`: fotos. Los archivos van en `src/assets`.
 
