@@ -5,8 +5,13 @@ import ServicesSummary from '../components/home/ServicesSummary'
 import Closing from '../components/layout/Closing'
 import { pages } from '../data/pages'
 import { pageMeta } from '../data/seo'
+import { listoParaBuscadores } from '../data/site'
+import { dentistData } from '../data/structuredData'
 
-export const meta = () => pageMeta(pages.inicio)
+export const meta = () => [
+  ...pageMeta(pages.inicio),
+  ...(listoParaBuscadores ? [{ 'script:ld+json': dentistData() }] : []),
+]
 
 export default function Home() {
   return (

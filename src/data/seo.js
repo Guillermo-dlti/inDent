@@ -1,4 +1,4 @@
-import { site } from './site'
+import { listoParaBuscadores, site } from './site'
 
 /** Etiquetas de una página de pages.js. */
 export function pageMeta({ path, title, description }) {
@@ -22,7 +22,7 @@ export function pageMeta({ path, title, description }) {
         ]
       : []),
     ...(site.publicado ? [] : [noindex]),
-    ...(site.publicado && url
+    ...(listoParaBuscadores
       ? [{ tagName: 'link', rel: 'canonical', href: url }]
       : []),
   ]

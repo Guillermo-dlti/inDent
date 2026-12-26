@@ -32,6 +32,9 @@ export const site = {
   mapa: null,
 }
 
+// Canonical, sitemap y datos estructurados necesitan la URL real.
+export const listoParaBuscadores = Boolean(site.publicado && site.url)
+
 export function oPendiente(valor, etiqueta) {
   return valor ?? `[${etiqueta}]`
 }
