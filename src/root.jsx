@@ -5,13 +5,17 @@ import Header from './components/layout/Header'
 import './index.css'
 
 export function links() {
-  return [figtree, gabarito].map((href) => ({
-    rel: 'preload',
-    as: 'font',
-    type: 'font/woff2',
-    href,
-    crossOrigin: 'anonymous',
-  }))
+  return [
+    { rel: 'icon', type: 'image/png', sizes: '96x96', href: '/favicon.png' },
+    { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },
+    ...[figtree, gabarito].map((href) => ({
+      rel: 'preload',
+      as: 'font',
+      type: 'font/woff2',
+      href,
+      crossOrigin: 'anonymous',
+    })),
+  ]
 }
 
 export function Layout({ children }) {
