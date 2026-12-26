@@ -1,9 +1,10 @@
 import PhotoSlot from '../components/ui/PhotoSlot'
 import Piece from '../components/ui/Piece'
+import SplitSection from '../components/ui/SplitSection'
 import { photos } from '../data/photos'
 import { oPendiente, site } from '../data/site'
 
-const { nombre, especialidad, cedula } = site.doctora
+const { nombre, especialidad, cedula, presentacion } = site.doctora
 
 export default function Doctor() {
   return (
@@ -34,6 +35,21 @@ export default function Doctor() {
           </div>
         </div>
       </section>
+      <SplitSection
+        title="Primero te explica, después decides tú"
+        className="pt-58 pb-30 text-[21px]"
+      >
+        <p className="mb-5">
+          Antes de tocar un diente te cuenta qué encontró, qué opciones tienes y
+          cuánto cuesta cada una. Si algo puede esperar, también te lo dice.
+        </p>
+        <p>
+          {oPendiente(
+            presentacion,
+            'Aquí van tres o cuatro líneas escritas por ella: por qué eligió esta profesión y cómo le gusta tratar a sus pacientes.',
+          )}
+        </p>
+      </SplitSection>
     </main>
   )
 }
