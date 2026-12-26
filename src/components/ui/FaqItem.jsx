@@ -19,7 +19,7 @@ export default function FaqItem({ question, answer, open }) {
           />
         </svg>
       </summary>
-      <p className="max-w-[34em] pr-11 pb-6.5">{answer}</p>
+      <p className="box-content max-w-[34em] pr-11 pb-6.5">{answer}</p>
     </details>
   )
 }
