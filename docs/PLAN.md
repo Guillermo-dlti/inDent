@@ -36,10 +36,10 @@ Siete etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y v
 
 ## 4. feat/servicios
 **Objetivo:** página de servicios.
-- [ ] Portada con la pieza magenta
-- [ ] Seis tratamientos con ancla propia
-- [ ] Preguntas frecuentes con `<details>`, la primera abierta
-- [ ] Cierre
+- [x] Portada con la pieza magenta
+- [x] Seis tratamientos con ancla propia
+- [x] Preguntas frecuentes con `<details>`, la primera abierta
+- [x] Cierre
 
 **Terminado cuando:** coincide con las capturas y las anclas del inicio llegan a su servicio.
 
