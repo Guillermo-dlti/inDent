@@ -6,4 +6,5 @@ export default [
   route('doctora', 'pages/Doctor.jsx'),
   route('contacto', 'pages/Contact.jsx'),
   route('aviso-de-privacidad', 'pages/Privacy.jsx'),
+  route('*', 'pages/NotFound.jsx'),
 ]
