@@ -1,3 +1,9 @@
+import HomeHero from '../components/home/HomeHero'
+
 export default function Home() {
-  return <h1>Una sonrisa que se sienta tuya</h1>
+  return (
+    <main id="contenido" tabIndex={-1}>
+      <HomeHero />
+    </main>
+  )
 }
