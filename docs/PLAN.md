@@ -26,11 +26,11 @@ Siete etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y v
 
 ## 3. feat/inicio
 **Objetivo:** página de inicio.
-- [ ] Datos de los seis servicios
-- [ ] Portada con las cuatro piezas: se arman al cargar y se mueven con el mouse
-- [ ] Servicios, cada uno enlazado a su ancla
-- [ ] La doctora y el consultorio
-- [ ] Cierre
+- [x] Datos de los seis servicios
+- [x] Portada con las cuatro piezas: se arman al cargar y se mueven con el mouse
+- [x] Servicios, cada uno enlazado a su ancla
+- [x] La doctora y el consultorio
+- [x] Cierre
 
 **Terminado cuando:** coincide con inicio-escritorio e inicio-celular.
 
