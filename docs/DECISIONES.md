@@ -12,3 +12,9 @@
 - **Canonical, sitemap, datos de Dentist e imagen para compartir necesitan `url`.** Con `url: null` se omiten, porque exigen direcciones completas y reales. El horario no va en los datos de Dentist porque schema.org pide un formato propio.
 - **`404.html` se genera al compilar y `vercel.json` publica `build/client` como sitio estático.** Así una dirección inexistente responde con la página 404 y código 404. Falta confirmarlo en Vercel.
 - **En /servicios la pieza magenta es más chica y sale un poco por la derecha hasta 480 px.** En la referencia su punta tocaba el título en celular; de 481 px en adelante queda igual.
+- **"Cómo llegar" se aparta de `diseno/referencia/contacto.html`.** La sección se rediseñó con un mapa a todo el ancho y un panel noche encima; en esa parte manda el sitio, no la referencia.
+- **MapLibre con mosaicos de OpenFreeMap.** No piden llave ni cuenta y permiten usar los colores del sitio. A cambio, al acercarse a la sección el navegador se conecta a `tiles.openfreemap.org`, que recibe la IP de la visita; hay que considerarlo en el aviso de privacidad.
+- **MapLibre se descarga solo cuando la sección está a 300 px de aparecer.** Pesa unos 270 kB comprimido más su worker, y así no entra en el paquete inicial ni en el prerender.
+- **El estilo Positron se descarga y se recolorea en el navegador.** Los colores salen de los tokens de `@theme`; los que solo usa el mapa van en `@theme static` para que Tailwind no los quite.
+- **Si a los 15 segundos no hay calles dibujadas se muestra el respaldo.** Así también se cubren los mosaicos bloqueados, que MapLibre daría por cargados con el mapa vacío.
+- **El panel va pegado a la orilla entre 1024 y 1439 px, y alineado al contenido desde 1440 px.** Antes de ese ancho el mapa asomaba a la izquierda como una tira angosta. Los cortes se escriben en rem porque Tailwind no ordena bien los que mezclan px y rem.

@@ -1,6 +1,6 @@
 # Plan de construcción
 
-Siete etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y vuelve a `develop` con `--no-ff`. Al cerrar cada etapa pasan lint y build, y se compara contra `diseno/capturas`.
+Ocho etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y vuelve a `develop` con `--no-ff`. Al cerrar cada etapa pasan lint y build, y se compara contra `diseno/capturas`.
 
 ## 1. chore/configuracion
 **Objetivo:** que el proyecto compile cada página como HTML completo.
@@ -70,3 +70,13 @@ Siete etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y v
 - [x] Verificación final de todas las páginas
 
 **Terminado cuando:** lint y build pasan, cada ruta tiene HTML con contenido real y no hay diferencias con las capturas.
+
+## 8. feat/mapa
+**Objetivo:** que "Cómo llegar" tenga un mapa interactivo con la identidad de inDent.
+- [x] Dirección por partes, coordenadas y enlaces a Google Maps y Waze
+- [x] Panel con los datos, "Abrir en Google Maps", "Abrir en Waze" y "Copiar dirección"
+- [x] Mapa con los colores del sitio y la pieza magenta como pin
+- [x] Versión de respaldo si el mapa o WebGL falla
+- [x] Revisión de 360 a 1920 px, teclado, foco, contraste y movimiento reducido
+
+**Terminado cuando:** la punta de la pieza cae en las coordenadas en todos los anchos y los botones sirven aunque el mapa no cargue.
