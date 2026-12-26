@@ -4,12 +4,12 @@ Siete etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y v
 
 ## 1. chore/configuracion
 **Objetivo:** que el proyecto compile cada página como HTML completo.
-- [ ] `.gitignore` con build, .react-router y archivos .env
-- [ ] Instalar React Router (modo framework), Tailwind CSS v4 y las fuentes locales
-- [ ] Reemplazar index.html, main.jsx y App.jsx por root.jsx, routes.js y una página mínima por ruta
-- [ ] Ajustar ESLint a React Router
-- [ ] Borrar los archivos de demostración de Vite
-- [ ] Iniciar docs/DECISIONES.md
+- [x] `.gitignore` con build, .react-router y archivos .env
+- [x] Instalar React Router (modo framework), Tailwind CSS v4 y las fuentes locales
+- [x] Reemplazar index.html, main.jsx y App.jsx por root.jsx, routes.js y una página mínima por ruta
+- [x] Ajustar ESLint a React Router
+- [x] Borrar los archivos de demostración de Vite
+- [x] Iniciar docs/DECISIONES.md
 
 **Terminado cuando:** lint y build pasan y `build/client` tiene un HTML por ruta.
 
