@@ -3,18 +3,19 @@
 Sitio de un consultorio dental. Textos e interfaz en español de México.
 
 ## Stack
-React con JavaScript (sin TypeScript), React Router en modo framework (`ssr: false`, prerender), Vite, Tailwind CSS v4 y ESLint. Sin librerías de componentes ni de animación.
+React con JavaScript (sin TypeScript), React Router en modo framework (`ssr: false`, prerender), Vite, Tailwind CSS v4 y ESLint. Sin librerías de componentes ni de animación. MapLibre solo para el mapa de `/contacto`, con carga diferida.
 
 ## Comandos
 `npm run dev`, `npm run lint`, `npm run build`, `npm run preview`.
 
 ## Estructura
 - `src/pages`: una por ruta (`src/routes.js`). Una ruta nueva también va en `prerender` (`react-router.config.js`) y en `src/data/pages.js`.
-- `src/components`: `layout`, `ui` y `home`.
+- `src/components`: `layout`, `ui`, `home` y `contact`.
 - `src/data`: textos y datos. Lo que falta va en `null` y se muestra con `oPendiente`.
 
 ## Reglas de diseño
 - La fuente de verdad es `diseno/`; si algo no coincide, manda `diseno/referencia/*.html`.
+- Excepción: "Cómo llegar" de `/contacto` (`src/components/contact`) reemplaza a la sección de `diseno/referencia/contacto.html`.
 - Colores y fuentes solo como tokens de `@theme` en `src/index.css`.
 - Las cuatro piezas del logo son el único adorno. Sin sombras, tarjetas ni degradados. Las piezas no tapan texto.
 - No inventar datos, textos legales ni secciones.

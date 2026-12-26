@@ -18,7 +18,17 @@ export const site = {
     presentacion: null,
   },
 
-  direccion: null,
+  direccion: {
+    calle: 'Calle Tarascos 3426',
+    colonia: 'Monraz',
+    codigoPostal: '44670',
+    ciudad: 'Guadalajara',
+    estado: 'Jalisco',
+    referencia: 'Frente al Hospital Ángeles del Carmen',
+  },
+  consultorio: null,
+  coordenadas: { lat: 20.681367, lng: -103.3981842 },
+  googlePlaceId: 'ChIJVR7HxGauKIQRc-DSUMs5GKw',
   horario: null,
   telefono: null,
   // Con lada de país y solo dígitos, por ejemplo 52 y los 10 números.
@@ -28,8 +38,6 @@ export const site = {
   estacionamiento: null,
   formasDePago: null,
   atencionNinos: null,
-  // Dirección src del código para insertar de Google Maps
-  mapa: null,
 }
 
 // Canonical, sitemap y datos estructurados necesitan la URL real.

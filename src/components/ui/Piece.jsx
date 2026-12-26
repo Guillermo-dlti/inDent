@@ -11,12 +11,18 @@ const PIECES = {
 }
 
 /** Pieza del logo en volumen. Es decorativa, por eso lleva alt vacío. */
-export default function Piece({ name, className = '', loading = 'lazy' }) {
+export default function Piece({
+  name,
+  className = '',
+  loading = 'lazy',
+  style,
+}) {
   return (
     <img
       {...PIECES[name]}
       alt=""
       loading={loading}
+      style={style}
       className={`pointer-events-none ${className}`}
     />
   )
