@@ -4,7 +4,11 @@ import Piece from '../components/ui/Piece'
 import ServiceItem from '../components/ui/ServiceItem'
 import SplitSection from '../components/ui/SplitSection'
 import { faqs } from '../data/faqs'
+import { pages } from '../data/pages'
+import { pageMeta } from '../data/seo'
 import { services } from '../data/services'
+
+export const meta = () => pageMeta(pages.servicios)
 
 export default function Services() {
   return (

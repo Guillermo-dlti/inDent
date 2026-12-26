@@ -3,6 +3,10 @@ import SimpleFooter from '../components/layout/SimpleFooter'
 import MapSlot from '../components/ui/MapSlot'
 import MessageBuilder from '../components/ui/MessageBuilder'
 import Piece from '../components/ui/Piece'
+import { pages } from '../data/pages'
+import { pageMeta } from '../data/seo'
+
+export const meta = () => pageMeta(pages.contacto)
 
 export default function Contact() {
   return (

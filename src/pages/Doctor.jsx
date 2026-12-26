@@ -3,8 +3,12 @@ import PhotoSlot from '../components/ui/PhotoSlot'
 import Piece from '../components/ui/Piece'
 import SplitSection from '../components/ui/SplitSection'
 import { education } from '../data/education'
+import { pages } from '../data/pages'
 import { photos } from '../data/photos'
+import { pageMeta } from '../data/seo'
 import { oPendiente, site } from '../data/site'
+
+export const meta = () => pageMeta(pages.doctora)
 
 const { nombre, especialidad, cedula, presentacion } = site.doctora
 
