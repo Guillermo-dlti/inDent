@@ -1,3 +1,4 @@
+import DoctorQuote from '../components/doctor/DoctorQuote'
 import Closing from '../components/layout/Closing'
 import PhotoSlot from '../components/ui/PhotoSlot'
 import Piece from '../components/ui/Piece'
@@ -41,8 +42,9 @@ export default function Doctor() {
             </div>
             <div className="relative z-1 -mb-30 min-w-0 flex-[1_1_340px]">
               <PhotoSlot
-                photo={photos.retratoDoctora}
-                label="Retrato de la doctora"
+                photo={photos.doctoraRetrato}
+                loading="eager"
+                fetchPriority="high"
                 className="aspect-5/6 bg-lila-medio"
               />
               <Piece
@@ -86,17 +88,12 @@ export default function Doctor() {
         <section aria-label="Fotos" className="flex flex-wrap bg-aqua">
           <div className="min-w-0 flex-[1.7_1_320px]">
             <PhotoSlot
-              photo={photos.doctoraConPaciente}
-              label="La doctora con un paciente"
+              photo={photos.doctoraAbrazo}
               className="h-[clamp(280px,40vw,620px)] bg-aqua-foto"
             />
           </div>
           <div className="min-w-0 flex-[1_1_320px]">
-            <PhotoSlot
-              photo={photos.detalleConsultorio}
-              label="Detalle del consultorio"
-              className="h-[clamp(280px,40vw,620px)] bg-aqua-foto-medio"
-            />
+            <DoctorQuote className="h-[clamp(280px,40vw,620px)]" />
           </div>
         </section>
       </main>

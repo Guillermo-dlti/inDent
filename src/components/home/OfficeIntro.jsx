@@ -15,16 +15,17 @@ export default function OfficeIntro() {
             ya le resulte familiar.
           </p>
         </div>
-        <div className="relative min-w-0 flex-[1.7_1_340px]">
-          <PhotoSlot
-            photo={photos.consultorio}
-            label="Foto del consultorio"
-            className="aspect-3/2 bg-aqua-foto"
-          />
-          <Piece
-            name="lila"
-            className="absolute bottom-[-13%] left-[-7%] w-[15%] -rotate-12"
-          />
+        <div className="min-w-0 flex-[1_1_320px]">
+          <div className="relative mx-auto max-w-[400px]">
+            <PhotoSlot
+              photo={photos.consultorio}
+              className="aspect-3/4 bg-aqua-foto"
+            />
+            <Piece
+              name="lila"
+              className="absolute bottom-[-13%] left-[-14%] w-[30%] -rotate-12"
+            />
+          </div>
         </div>
       </div>
     </section>
