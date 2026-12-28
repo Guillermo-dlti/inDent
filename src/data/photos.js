@@ -9,9 +9,9 @@ export const photos = {
   doctoraGuantes: {
     src: doctoraGuantes,
     alt: 'La Dra. Gladys sonríe mientras se pone los guantes',
-    width: 1280,
-    height: 1280,
-    style: { objectPosition: '50% 35%' },
+    width: 1840,
+    height: 1640,
+    style: { objectPosition: '42% 100%' },
   },
   consultorio: {
     src: consultorio,
@@ -30,7 +30,6 @@ export const photos = {
     src: doctoraAbrazo,
     alt: 'La Dra. Gladys levanta el pulgar mientras un paciente la abraza',
     width: 1440,
-    height: 815,
-    style: { objectPosition: '70% 50%' },
+    height: 1000,
   },
 }
