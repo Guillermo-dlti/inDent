@@ -93,7 +93,7 @@ export default function Doctor() {
             />
           </div>
           <div className="min-w-0 flex-[1_1_320px]">
-            <DoctorQuote className="h-full min-h-70" />
+            <DoctorQuote className="h-full min-h-70 sm:min-h-0" />
           </div>
         </section>
       </main>
