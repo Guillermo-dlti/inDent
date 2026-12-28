@@ -138,10 +138,10 @@ Quince etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y 
 
 ## 15. feat/fotos
 **Objetivo:** que las familias conozcan a la doctora y el consultorio con fotos reales.
-- [ ] Cuatro fotos en `src/data/photos.js`, con su tamaño y su encuadre
-- [ ] Espacio vertical para la foto del consultorio
-- [ ] Frase de la doctora en lugar de "Detalle del consultorio"
-- [ ] Limpieza de lo que ya no se usa
-- [ ] Revisión de Inicio y La doctora de 360 a 1920 px
+- [x] Cuatro fotos en `src/data/photos.js`, con su tamaño y su encuadre
+- [x] Espacio vertical para la foto del consultorio
+- [x] Frase de la doctora en lugar de "Detalle del consultorio"
+- [x] Limpieza de lo que ya no se usa
+- [x] Revisión de Inicio y La doctora de 360 a 1920 px
 
 **Terminado cuando:** ninguna cara sale cortada ni tapada y las páginas no brincan al cargar.

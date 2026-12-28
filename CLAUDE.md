@@ -23,6 +23,7 @@ React con JavaScript (sin TypeScript), React Router en modo framework (`ssr: fal
 - Colores y fuentes solo como tokens de `@theme` en `src/index.css`.
 - Las cuatro piezas del logo son el único adorno, salvo el arco de dientes y el cepillo de `/contacto`. Sin sombras, tarjetas ni degradados. Las piezas no tapan texto.
 - No inventar datos, textos legales ni secciones.
+- Ninguna foto de pacientes entra al repo sin permiso de su familia.
 - Respetar `prefers-reduced-motion`, foco visible y contraste AA. Las franjas oscuras usan `franja-noche` y los paneles blancos sobre color, `franja-clara`.
 
 ## Ramas
