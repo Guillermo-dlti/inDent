@@ -26,3 +26,4 @@
 - **Las indicaciones de urgencia van en la nota de cada motivo de /contacto.** Quien llega con dolor o un golpe las ve sin buscar.
 - **El inicio y /contacto comparten `LocationSection`.** Cambian solo el título, los datos y el color del panel. En el inicio el panel es blanco para que no se junte con el cierre, que es noche; sus enlaces y su foco son morados porque el aqua no contrasta sobre blanco.
 - **El cierre del inicio no repite dirección, horario ni teléfono.** Se ven justo arriba, en el panel del mapa.
+- **El menú es fijo solo con CSS (`position: sticky` y `top` negativo).** Al bajar se esconde la fila del logo en celular y parte del margen en pantallas grandes, sin JavaScript de scroll. Reemplaza al encabezado de la referencia.

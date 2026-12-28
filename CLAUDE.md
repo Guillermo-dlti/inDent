@@ -16,6 +16,7 @@ React con JavaScript (sin TypeScript), React Router en modo framework (`ssr: fal
 ## Reglas de diseño
 - La fuente de verdad es `diseno/`; si algo no coincide, manda `diseno/referencia/*.html`.
 - Los textos de `src/` reemplazan a los de `diseno/`, que eran para adultos.
+- Excepción: el menú fijo con "Inicio" (`src/components/layout/Header.jsx`) reemplaza al encabezado de `diseno/referencia`. Si cambia su alto, ajusta `scroll-padding-top` en `src/index.css`.
 - Excepción: "Cómo llegar" de `/contacto` (`src/components/location`) reemplaza a la sección de `diseno/referencia/contacto.html`.
 - Colores y fuentes solo como tokens de `@theme` en `src/index.css`.
 - Las cuatro piezas del logo son el único adorno. Sin sombras, tarjetas ni degradados. Las piezas no tapan texto.
