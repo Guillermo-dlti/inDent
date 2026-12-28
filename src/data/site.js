@@ -51,7 +51,6 @@ export const site = {
   instagram: 'indent.mx',
   estacionamiento: 'En la calle, según disponibilidad',
   formasDePago: null,
-  atencionNinos: null,
 }
 
 // Canonical, sitemap y datos estructurados necesitan la URL real.

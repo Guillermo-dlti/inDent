@@ -25,8 +25,8 @@ export default function Services() {
               Servicios
             </h1>
             <p className="relative max-w-[23em] text-[21px] leading-normal text-lila-claro">
-              No hace falta que sepas cuál necesitas. Cuéntanos qué te pasa y lo
-              vemos en la revisión.
+              No hace falta que sepas cuál necesita tu peque. Cuéntanos qué le
+              pasa y lo vemos en la revisión.
             </p>
           </div>
         </section>
@@ -42,7 +42,7 @@ export default function Services() {
           ))}
         </section>
         <SplitSection
-          title="Lo que casi todos preguntan"
+          title="Lo que más preguntan mamás y papás"
           className="bg-lila py-28"
         >
           {faqs.map(({ question, answer }, i) => (
@@ -56,7 +56,7 @@ export default function Services() {
         </SplitSection>
       </main>
       <Closing
-        title="¿No sabes cuál necesitas? Llámanos"
+        title="¿No sabes cuál necesita? Llámanos"
         piece="aqua"
         pieceClassName="top-0 right-[5%] w-1/4 rotate-10"
       />
