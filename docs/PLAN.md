@@ -1,6 +1,6 @@
 # Plan de construcción
 
-Once etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y vuelve a `develop` con `--no-ff`. Al cerrar cada etapa pasan lint y build, y se compara contra `diseno/capturas`.
+Doce etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y vuelve a `develop` con `--no-ff`. Al cerrar cada etapa pasan lint y build, y se compara contra `diseno/capturas`.
 
 ## 1. chore/configuracion
 **Objetivo:** que el proyecto compile cada página como HTML completo.
@@ -107,3 +107,12 @@ Once etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y vu
 - [x] Revisión de todas las páginas de 360 a 1920 px
 
 **Terminado cuando:** el mapa funciona en las dos páginas y no entra en la carga inicial.
+
+## 12. feat/menu-fijo
+**Objetivo:** que el menú esté siempre a la mano.
+- [x] Enlace "Inicio", marcado solo en la portada
+- [x] Menú fijo: una fila más delgada desde 640 px y solo los enlaces en celular
+- [x] Anclas y foco visibles debajo del menú
+- [x] Revisión de todas las páginas de 360 a 1920 px
+
+**Terminado cuando:** nada pasa por encima del menú y cada ancla muestra su título.

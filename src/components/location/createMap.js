@@ -79,7 +79,8 @@ export async function createMap(container, signal) {
 
   // El centro del mapa es el del espacio que el panel deja libre.
   const updatePadding = () => {
-    const covered = parseFloat(getComputedStyle(container).paddingLeft)
+    // Al salir de la página puede llegar un último aviso sin estilos que leer.
+    const covered = parseFloat(getComputedStyle(container).paddingLeft) || 0
     map.setPadding({ left: covered, top: 0, right: 0, bottom: 0 })
   }
   updatePadding()
