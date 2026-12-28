@@ -41,7 +41,7 @@ export default function App() {
     <div className="overflow-clip bg-white font-texto text-[18px] leading-[1.55] text-noche">
       <a
         href="#contenido"
-        className="franja-noche sr-only z-10 px-6 py-3 text-white hover:text-white focus:not-sr-only focus:absolute focus:top-2 focus:left-2"
+        className="franja-noche sr-only z-30 px-6 py-3 text-white hover:text-white focus:not-sr-only focus:absolute focus:top-2 focus:left-2"
       >
         Saltar al contenido
       </a>
