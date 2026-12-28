@@ -11,22 +11,28 @@ const all = [
     answer: `Llámanos al ${site.telefono} en el horario del consultorio: ${horario}.`,
   },
   {
-    question: '¿Cuánto cuesta?',
+    question: '¿A qué edad es la primera visita?',
     answer:
-      'Depende de lo que necesites. Después de revisarte te damos el precio, siempre antes de empezar.',
+      'Cuando le sale el primer diente o, a más tardar, al cumplir un año.',
   },
   {
-    question: '¿Me va a doler?',
+    question: '¿Qué pasa si llora o le da miedo?',
     answer:
-      'Usamos anestesia local en los tratamientos que la necesitan. Si algo te molesta, avísanos y paramos.',
+      'Es muy común y no pasa nada. Vamos a su ritmo: le explicamos cada paso con palabras que entiende y, si necesita una pausa, paramos.',
+  },
+  {
+    question: '¿Le va a doler?',
+    answer:
+      'Usamos anestesia local en los tratamientos que la necesitan. Si algo le molesta, nos avisa y paramos.',
+  },
+  {
+    question: '¿Cuánto cuesta?',
+    answer:
+      'Depende de lo que necesite. Después de la revisión te damos el precio, siempre antes de empezar.',
   },
   {
     question: '¿Qué formas de pago aceptan?',
     answer: site.formasDePago,
-  },
-  {
-    question: '¿Atienden niños?',
-    answer: site.atencionNinos,
   },
 ]
 

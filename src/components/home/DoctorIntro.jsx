@@ -25,11 +25,11 @@ export default function DoctorIntro() {
       </div>
       <div className="flex min-w-0 flex-[1_1_340px] flex-col items-start justify-center py-22 pr-[clamp(24px,5vw,80px)] pl-[clamp(24px,9vw,136px)]">
         <h2 className="mb-6 text-[clamp(40px,4.2vw,60px)] leading-none">
-          Te atiende la doctora {nombre}
+          Los atiende la Dra. {nombre}
         </h2>
         <p className="mb-5 text-[20px]">
-          Antes de empezar te explica qué encontró, qué opciones tienes y
-          cuánto cuesta cada una. Tú decides con calma.
+          Antes de empezar te explica qué encontró, qué opciones hay y cuánto
+          cuesta cada una. A tu peque se lo cuenta con palabras que entiende.
         </p>
         <p className="mb-7">
           {especialidad}

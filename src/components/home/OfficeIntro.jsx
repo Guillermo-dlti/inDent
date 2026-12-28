@@ -11,8 +11,8 @@ export default function OfficeIntro() {
             Conoce el consultorio antes de venir
           </h2>
           <p className="max-w-[24em] text-[20px]">
-            Mira dónde te vamos a atender, para que el primer día ya te
-            resulte familiar.
+            Enséñale a tu peque dónde va a ser su cita, para que el primer día
+            ya le resulte familiar.
           </p>
         </div>
         <div className="relative min-w-0 flex-[1.7_1_340px]">

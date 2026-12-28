@@ -92,10 +92,10 @@ Once etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y vu
 
 ## 10. feat/enfoque-ninos
 **Objetivo:** que el sitio le hable a la mamá o al papá.
-- [ ] Textos del inicio y de la doctora
-- [ ] Seis servicios de odontopediatría y preguntas frecuentes
-- [ ] Motivos de contacto, con indicaciones de urgencia
-- [ ] Títulos y descripciones
+- [x] Textos del inicio y de la doctora
+- [x] Seis servicios de odontopediatría y preguntas frecuentes
+- [x] Motivos de contacto, con indicaciones de urgencia
+- [x] Títulos y descripciones
 
 **Terminado cuando:** no quedan textos para pacientes adultos.
 

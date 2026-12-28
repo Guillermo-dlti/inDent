@@ -4,27 +4,27 @@ import { site } from './site'
 export const pages = {
   inicio: {
     path: '/',
-    title: `${site.nombre}, ${site.lema}`,
+    title: `${site.nombre} | Odontopediatra en Guadalajara`,
     description:
-      'Odontología integral con atención personalizada, para que te sientas en confianza desde la primera visita.',
+      'La Dra. Gladys de la Torre es odontopediatra en Guadalajara y atiende a bebés y niños desde su primer diente. Consultorio en la colonia Monraz.',
   },
   servicios: {
     path: '/servicios',
-    title: `Servicios | ${site.nombre}`,
+    title: `Dentista para niños en Guadalajara | ${site.nombre}`,
     description:
-      'Limpieza dental, resinas, blanqueamiento, ortodoncia, diseño de sonrisa y rehabilitación oral. Cuéntanos qué te pasa y lo vemos en la revisión.',
+      'Primera visita, limpieza, selladores, caries, pulpotomía y hábitos, con una odontopediatra en Guadalajara. Cuéntanos qué le pasa a tu peque.',
   },
   doctora: {
     path: '/doctora',
-    title: `La doctora | ${site.nombre}`,
+    title: `Dra. Gladys de la Torre, odontopediatra | ${site.nombre}`,
     description:
-      'Conoce a la doctora: te cuenta qué encontró, qué opciones tienes y cuánto cuesta cada una. Después decides tú.',
+      'Conoce a la Dra. Gladys de la Torre, odontopediatra en Guadalajara: su formación y cómo atiende a los niños.',
   },
   contacto: {
     path: '/contacto',
-    title: `Contacto | ${site.nombre}`,
+    title: `Citas y ubicación | ${site.nombre}`,
     description:
-      'Dinos qué te trae por aquí y agenda tu cita por teléfono. Consulta también cómo llegar.',
+      'Agenda por teléfono una cita para tu peque con una odontopediatra en Guadalajara. Consulta el horario y cómo llegar.',
   },
   aviso: {
     path: '/aviso-de-privacidad',

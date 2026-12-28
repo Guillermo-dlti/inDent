@@ -1,6 +1,6 @@
 # inDent
 
-Sitio web del consultorio dental inDent, Odontología Integral. React, React Router (páginas prerenderizadas), Vite y Tailwind CSS v4.
+Sitio web de inDent, consultorio de odontopediatría en Guadalajara. Le habla a la mamá o al papá. React, React Router (páginas prerenderizadas), Vite y Tailwind CSS v4.
 
 ## Verlo en la computadora
 
@@ -24,9 +24,11 @@ Abre http://localhost:5173.
 
 Todo lo que se ve entre [CORCHETES] falta. Se llena en `src/data`:
 
-- `site.js`: doctora, número de consultorio, horario, teléfono, WhatsApp, Instagram, estacionamiento, formas de pago, atención a niños y URL del sitio.
-- `education.js`: formación de la doctora.
+- `site.js`: presentación de la doctora, WhatsApp, formas de pago y URL del sitio.
+- `education.js`: universidad de la especialidad y años (opcionales).
 - `photos.js`: fotos. Los archivos van en `src/assets`.
+
+Mientras `whatsapp` sea `null`, el sitio invita a llamar por teléfono. Las preguntas frecuentes sin respuesta no se muestran.
 
 El texto del aviso de privacidad va en `src/pages/Privacy.jsx`.
 
