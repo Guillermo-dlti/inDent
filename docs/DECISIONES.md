@@ -35,3 +35,6 @@
 - **El cepillo talla en cada cambio de edad.** En la referencia no lo hacía al saltar un número par de dientes.
 - **La descripción de /contacto para buscadores menciona WhatsApp.** Decía que las citas eran solo por teléfono.
 - **El último diente es "+12" y no una edad exacta.** Cada opción de `ages.js` trae su texto para el diente, el título y el lector de pantalla, porque el índice 13 no significa 13 años.
+- **La foto del consultorio va en vertical (3/4) y mide 400 px de ancho como máximo.** El archivo es de 382 x 510 px; en el espacio 3/2 de la referencia se vería borrosa y recortada.
+- **"Tú sonríe, yo me encargo del resto" es texto y no imagen.** Reemplaza a "Detalle del consultorio" de la referencia. Los tres renglones son visuales; el lector de pantalla recibe la frase completa en un solo texto.
+- **Ninguna foto de pacientes entra al repositorio sin permiso de su familia.** El repositorio es público y lo que se sube queda en el historial aunque después se borre.

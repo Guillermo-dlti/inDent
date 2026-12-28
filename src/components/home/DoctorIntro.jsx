@@ -14,8 +14,7 @@ export default function DoctorIntro() {
     <section className="relative z-1 flex flex-wrap items-stretch bg-lila">
       <div className="relative min-w-0 flex-[1.25_1_340px]">
         <PhotoSlot
-          photo={photos.doctoraConPacienteInicio}
-          label="Foto grande de la doctora con un paciente"
+          photo={photos.doctoraGuantes}
           className="h-full min-h-[clamp(420px,52vw,760px)] bg-lila-medio"
         />
         <Piece
