@@ -31,7 +31,7 @@ export default function CopyAddress() {
       </button>
       <p
         aria-live="polite"
-        className="min-h-[1.55em] basis-full text-aqua-claro"
+        className="min-h-[1.55em] basis-full text-(--color-enlace-activo)"
       >
         {message}
       </p>

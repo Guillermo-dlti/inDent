@@ -41,7 +41,7 @@ export default function MessageBuilder() {
           </p>
           <p
             aria-live="polite"
-            className="mb-8 min-h-[4.05em] text-[clamp(23px,2.1vw,30px)] leading-[1.35]"
+            className="mb-8 min-h-[4.05em] max-sm:min-h-[5.4em] text-[clamp(23px,2.1vw,30px)] leading-[1.35]"
           >
             {selected.message}
           </p>
@@ -62,7 +62,7 @@ export default function MessageBuilder() {
         </div>
         <p
           aria-live="polite"
-          className="mt-6 min-h-[6.2em] max-w-[25em] text-lila-texto"
+          className="mt-6 min-h-[6.2em] max-sm:min-h-[7.75em] max-w-[25em] text-lila-texto"
         >
           {selected.note}
         </p>
