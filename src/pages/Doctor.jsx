@@ -58,13 +58,16 @@ export default function Doctor() {
           className="pt-58 pb-30 text-[21px]"
         >
           <p className="mb-5">
-            Antes de tocar un diente te cuenta qué encontró, qué opciones tienes y
+            Antes de tocar un diente te cuenta qué encontró, qué opciones hay y
             cuánto cuesta cada una. Si algo puede esperar, también te lo dice.
+          </p>
+          <p className="mb-5">
+            A tu peque le habla con palabras que entiende y va a su ritmo.
           </p>
           <p>
             {oPendiente(
               presentacion,
-              'Aquí van tres o cuatro líneas escritas por ella: por qué eligió esta profesión y cómo le gusta tratar a sus pacientes.',
+              'Aquí van tres o cuatro líneas escritas por ella: por qué eligió esta profesión y cómo le gusta tratar a los niños.',
             )}
           </p>
         </SplitSection>
