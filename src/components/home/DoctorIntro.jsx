@@ -16,7 +16,7 @@ export default function DoctorIntro() {
         <PhotoSlot
           photo={photos.doctoraGuantes}
           className="h-full min-h-[clamp(420px,52vw,760px)] overflow-hidden bg-lila-medio"
-          imgClassName="origin-bottom scale-115 min-[680px]:max-lg:scale-100"
+          imgClassName="origin-bottom scale-115 min-[600px]:max-lg:scale-100 min-[680px]:max-lg:object-[35%_100%]!"
         />
         <Piece
           name="violeta"
