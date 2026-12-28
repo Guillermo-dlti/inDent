@@ -7,6 +7,8 @@ const TEETH = ageOptions.map(({ tooth }, index) => ({
   text: tooth,
   ...toothPlace(index),
 }))
+// Para que quepan los 14 dientes. El cepillo conserva su tamaño.
+const TOOTH_SCALE = 0.94
 const FOAM = [
   [-30, -34, 11],
   [-8, -44, 15],
@@ -19,10 +21,10 @@ const BRISTLES = [6, 22, 38, 54]
 const TOUCH_SLOP = 6
 
 /**
- * Arco de dientes que se cepilla hasta la edad. `selected` es el índice en
- * ageOptions. El control real es el `range`:
- * el dibujo solo lo mueve con el ratón o el dedo. `children` va al centro.
- * Usa los colores --tinta y --mango de la sección.
+ * Arco de dientes que se cepilla hasta la edad. El control real es el `range`:
+ * el dibujo solo lo mueve con el ratón o el dedo. `selected` es el índice en
+ * ageOptions y `children` va al centro. Usa los colores --tinta y --mango de
+ * la sección.
  */
 export default function ToothArc({ selected, onChange, children }) {
   const range = useRef(null)
@@ -89,7 +91,7 @@ export default function ToothArc({ selected, onChange, children }) {
           return (
             <g
               key={tooth.index}
-              transform={`translate(${tooth.x} ${tooth.y}) rotate(${tooth.angle})`}
+              transform={`translate(${tooth.x} ${tooth.y}) rotate(${tooth.angle}) scale(${TOOTH_SCALE})`}
             >
               <path
                 d="M-30 -40C-14 -48 14 -48 30 -40C40 -34 40 -8 36 14C33 34 26 42 14 42C8 42 5 38 0 38C-5 38 -8 42 -14 42C-26 42 -33 34 -36 14C-40 -8 -40 -34 -30 -40Z"
