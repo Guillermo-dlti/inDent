@@ -4,8 +4,16 @@ import Piece from '../ui/Piece'
 import ContactDetails from './ContactDetails'
 import PrivacyLink from './PrivacyLink'
 
-/** Cierre de página: invitación a agendar y pie, con una pieza que cruza ambos. */
-export default function Closing({ title, piece, pieceClassName }) {
+/**
+ * Cierre de página: invitación a agendar y pie, con una pieza que cruza ambos.
+ * `showDetails` en false quita los datos si la página ya los muestra arriba.
+ */
+export default function Closing({
+  title,
+  piece,
+  pieceClassName,
+  showDetails = true,
+}) {
   return (
     <div className="franja-noche relative overflow-hidden">
       <Piece name={piece} className={`absolute ${pieceClassName}`} />
@@ -24,11 +32,13 @@ export default function Closing({ title, piece, pieceClassName }) {
         </Button>
       </section>
       <footer className="contenido relative pt-8 pb-10">
-        <ContactDetails
-          fields={['direccion', 'horario', 'telefono']}
-          className="grid max-w-[860px] grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-x-10 gap-y-7"
-        />
-        <p className="mt-9">
+        {showDetails && (
+          <ContactDetails
+            fields={['direccion', 'horario', 'telefono']}
+            className="mb-9 grid max-w-[860px] grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-x-10 gap-y-7"
+          />
+        )}
+        <p>
           <PrivacyLink />
         </p>
       </footer>

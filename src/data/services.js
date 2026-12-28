@@ -1,57 +1,54 @@
 // `id` es el ancla del servicio en /servicios.
 export const services = [
   {
+    id: 'primera-visita',
+    name: 'Primera visita y bebés',
+    summary:
+      'Revisamos sus encías y primeros dientes, y te enseñamos a limpiarlos en casa.',
+    description:
+      'Revisamos con calma sus encías y sus primeros dientes. También te enseñamos a limpiarlos en casa y resolvemos tus dudas.',
+    goodFor: 'ya le salió el primer diente o está por cumplir un año.',
+  },
+  {
     id: 'limpieza',
     name: 'Limpieza dental',
-    summary: 'Retiramos sarro y placa, y revisamos cómo están tus encías.',
+    summary: 'Retiramos la placa y el sarro, y le enseñamos a cepillarse.',
     description:
-      'Retiramos el sarro y la placa que el cepillo no quita, y revisamos cómo están tus encías.',
-    goodFor:
-      'te sangran las encías al cepillarte, ves sarro o hace mucho que no vas al dentista.',
+      'Retiramos la placa y el sarro que el cepillo no quita. De paso le enseñamos a cepillarse, para que practique en casa.',
+    goodFor: 'le cuesta cepillarse o hace mucho que no va al dentista.',
   },
   {
-    id: 'resinas',
-    name: 'Resinas',
+    id: 'selladores',
+    name: 'Selladores',
+    summary: 'Protegemos las muelas donde más se atora la comida.',
+    description:
+      'Ponemos una capa delgada sobre las muelas, en los surcos donde se atora la comida. Ayuda a protegerlas de la caries.',
+    goodFor: 'ya le salieron las primeras muelas permanentes.',
+  },
+  {
+    id: 'caries',
+    name: 'Caries',
+    summary: 'Quitamos la caries y reparamos el diente.',
+    description:
+      'Quitamos la parte dañada y reparamos el diente. Antes le explicamos qué vamos a hacer, con palabras que entiende.',
+    goodFor: 'ves manchas u hoyitos, o le molesta lo frío o lo dulce.',
+  },
+  {
+    id: 'pulpotomia',
+    name: 'Pulpotomía',
     summary:
-      'Reparamos caries y fracturas pequeñas con material del color de tu diente.',
+      'Un tratamiento para conservar un diente de leche con caries profunda.',
     description:
-      'Quitamos la caries o reparamos la fractura y reconstruimos el diente con un material de su mismo color.',
-    goodFor:
-      'tienes una caries, se te despostilló un diente o una resina vieja ya se gastó.',
+      'Cuando la caries es profunda, tratamos el nervio del diente de leche para tratar de conservarlo. En la revisión te decimos si es lo indicado.',
+    goodFor: 'le duele al comer o la caries ya avanzó.',
   },
   {
-    id: 'blanqueamiento',
-    name: 'Blanqueamiento',
-    summary: 'Aclaramos el tono de tus dientes con supervisión de la doctora.',
-    description:
-      'Aclaramos el tono de tus dientes. Antes revisamos que estén sanos. No cambia el color de coronas ni resinas.',
-    goodFor: 'tus dientes están sanos y los quieres más claros.',
-  },
-  {
-    id: 'ortodoncia',
-    name: 'Ortodoncia',
-    summary: 'Alineamos tus dientes y corregimos la forma en que muerdes.',
-    description:
-      'Movemos tus dientes poco a poco hasta alinearlos y corregimos la forma en que muerdes.',
-    goodFor: 'tienes dientes encimados, separados o no muerdes parejo.',
-  },
-  {
-    id: 'diseno',
-    name: 'Diseño de sonrisa',
-    summary: 'Planeamos forma, tamaño y color para que vayan con tu cara.',
-    description:
-      'Planeamos juntos la forma, el tamaño y el color de tus dientes para que vayan con tu cara. Ves el plan antes de empezar.',
-    goodFor:
-      'te molestan varias cosas de tu sonrisa y no sabes por dónde empezar.',
-  },
-  {
-    id: 'rehabilitacion',
-    name: 'Rehabilitación oral',
+    id: 'habitos',
+    name: 'Hábitos y mordida',
     summary:
-      'Recuperamos dientes perdidos o muy dañados para que vuelvas a comer bien.',
+      'Revisamos cómo influyen el dedo y el chupón, y cómo crece su mandíbula.',
     description:
-      'Reponemos dientes perdidos o muy dañados para que vuelvas a comer y a hablar con comodidad.',
-    goodFor:
-      'te faltan dientes o los tienes tan gastados que te cuesta masticar.',
+      'Revisamos si el dedo o el chupón están afectando sus dientes y cómo va creciendo su mandíbula. Te decimos qué conviene hacer y cuándo.',
+    goodFor: 'se chupa el dedo, usa chupón o no muerde parejo.',
   },
 ]

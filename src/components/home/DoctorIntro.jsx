@@ -1,15 +1,13 @@
+import { cedulasTexto } from '../../data/contactInfo'
+import { education } from '../../data/education'
 import { photos } from '../../data/photos'
-import { oPendiente, site } from '../../data/site'
+import { site } from '../../data/site'
 import PhotoSlot from '../ui/PhotoSlot'
 import Piece from '../ui/Piece'
 import TextLink from '../ui/TextLink'
 
-const { nombre, universidad, especialidad, cedula } = site.doctora
-
-const studies =
-  universidad || especialidad
-    ? `${oPendiente(universidad, 'UNIVERSIDAD')}, ${oPendiente(especialidad, 'ESPECIALIDAD')}`
-    : '[UNIVERSIDAD Y ESPECIALIDAD]'
+const { nombre, especialidad } = site.doctora
+const [licenciatura] = education
 
 export default function DoctorIntro() {
   return (
@@ -27,16 +25,18 @@ export default function DoctorIntro() {
       </div>
       <div className="flex min-w-0 flex-[1_1_340px] flex-col items-start justify-center py-22 pr-[clamp(24px,5vw,80px)] pl-[clamp(24px,9vw,136px)]">
         <h2 className="mb-6 text-[clamp(40px,4.2vw,60px)] leading-none">
-          Te atiende la doctora {oPendiente(nombre, 'NOMBRE')}
+          Los atiende la Dra. {nombre}
         </h2>
         <p className="mb-5 text-[20px]">
-          Antes de empezar te explica qué encontró, qué opciones tienes y
-          cuánto cuesta cada una. Tú decides con calma.
+          Antes de empezar te explica qué encontró, qué opciones hay y cuánto
+          cuesta cada una. A tu peque se lo cuenta con palabras que entiende.
         </p>
         <p className="mb-7">
-          {studies}
+          {especialidad}
           <br />
-          Cédula profesional {oPendiente(cedula, 'NÚMERO')}
+          {licenciatura.title}, {licenciatura.school}
+          <br />
+          {cedulasTexto}
         </p>
         <TextLink to="/doctora">Conoce a la doctora</TextLink>
       </div>

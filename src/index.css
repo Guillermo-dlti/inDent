@@ -29,6 +29,7 @@
   --animate-llega-magenta: llega-magenta 1.5s cubic-bezier(0.16, 0.9, 0.2, 1);
   --animate-llega-aqua: llega-aqua 1.7s cubic-bezier(0.16, 0.9, 0.2, 1);
   --animate-llega-lila: llega-lila 1.7s cubic-bezier(0.16, 0.9, 0.2, 1);
+  --animate-cae-pin: cae-pin 0.7s cubic-bezier(0.3, 0, 0.3, 1) both;
 
   @keyframes llega-violeta {
     from {
@@ -50,6 +51,26 @@
       transform: translate(80%, 42%) rotate(34deg);
     }
   }
+  @keyframes cae-pin {
+    from {
+      transform: translateY(-220px);
+      opacity: 0;
+    }
+    70% {
+      transform: none;
+      opacity: 1;
+    }
+    84% {
+      transform: translateY(-10px);
+    }
+  }
+}
+
+/* Colores que solo usa el mapa. Los lee mapStyle.js, por eso van static. */
+@theme static {
+  --color-mapa-edificio: #dfcbe2;
+  --color-mapa-parque: #cfe7e6;
+  --color-mapa-agua: #a4d8d8;
 }
 
 @layer base {
@@ -98,6 +119,75 @@
 /* Franja oscura: texto blanco y foco aqua, que sobre claro no contrasta. */
 @utility franja-noche {
   --color-foco: var(--color-aqua);
+  --color-enlace: #fff;
+  --color-enlace-activo: var(--color-aqua-claro);
   background: var(--color-noche);
   color: #fff;
+}
+
+/* Panel claro sobre un fondo de color: enlaces y foco morados. */
+@utility franja-clara {
+  --color-foco: var(--color-morado);
+  --color-enlace: var(--color-morado);
+  --color-enlace-activo: var(--color-morado-oscuro);
+  background: #fff;
+  color: var(--color-noche);
+}
+
+/* Controles de MapLibre con el estilo del sitio. Su CSS llega después y sin
+   capa, así que aquí se gana por especificidad con .mapa. */
+.mapa {
+  padding-left: var(--mapa-cubierto);
+  font: inherit;
+
+  .maplibregl-canvas:focus-visible {
+    outline-offset: -6px;
+  }
+
+  .maplibregl-ctrl-top-right .maplibregl-ctrl-group {
+    margin: 16px 16px 0 0;
+    border-radius: 22px;
+    box-shadow: none;
+    overflow: visible;
+  }
+
+  .maplibregl-ctrl-group button:is(button, :focus:first-child) {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 22px;
+  }
+
+  .maplibregl-ctrl-group button + button {
+    border-top: 0;
+  }
+
+  .maplibregl-ctrl-group button:not(:disabled):hover {
+    background: var(--color-lila);
+  }
+
+  .maplibregl-ctrl-group button:focus:focus-visible {
+    box-shadow: none;
+    outline: 3px solid var(--color-morado);
+    outline-offset: -3px;
+  }
+
+  .maplibregl-ctrl.maplibregl-ctrl-attrib {
+    padding: 2px 8px;
+    background: #fff;
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .maplibregl-ctrl-attrib a {
+    color: var(--color-noche);
+  }
+
+  .maplibregl-cooperative-gesture-screen {
+    padding: 24px 24px 24px calc(var(--mapa-cubierto) + 24px);
+    background: color-mix(in srgb, var(--color-noche) 80%, transparent);
+    font-size: 21px;
+    text-align: center;
+  }
 }

@@ -7,8 +7,22 @@
 - **Foco morado sobre fondos claros y aqua sobre noche.** La referencia usa aqua en todo, pero sobre blanco y lila no llega al contraste AA.
 - **Encabezado, `main` y pie separados.** En la referencia la portada queda fuera de `main` y el pie dentro; se reordenó sin cambiar cómo se ve.
 - **El movimiento de las piezas usa variables CSS (`--x`, `--y`).** El mouse solo cambia dos valores y React no vuelve a dibujar.
-- **Sin número de WhatsApp el botón se ve atenuado.** Es la única diferencia visible con las capturas y desaparece al poner el número en `site.js`.
+- **Sin número de WhatsApp, /contacto invita a llamar.** El teléfono es una línea fija. El mensaje sirve de guía para la llamada, y al poner `whatsapp` en `site.js` vuelve solo el botón de WhatsApp. Los demás textos hablan de llamar.
 - **robots.txt siempre permite rastrear.** Si se bloqueara, los buscadores no podrían leer el `noindex`.
-- **Canonical, sitemap, datos de Dentist e imagen para compartir necesitan `url`.** Con `url: null` se omiten, porque exigen direcciones completas y reales. El horario no va en los datos de Dentist porque schema.org pide un formato propio.
+- **Canonical, sitemap, datos de Dentist e imagen para compartir necesitan `url`.** Con `url: null` se omiten, porque exigen direcciones completas y reales.
 - **`404.html` se genera al compilar y `vercel.json` publica `build/client` como sitio estático.** Así una dirección inexistente responde con la página 404 y código 404. Falta confirmarlo en Vercel.
 - **En /servicios la pieza magenta es más chica y sale un poco por la derecha hasta 480 px.** En la referencia su punta tocaba el título en celular; de 481 px en adelante queda igual.
+- **"Cómo llegar" se aparta de `diseno/referencia/contacto.html`.** La sección se rediseñó con un mapa a todo el ancho y un panel noche encima; en esa parte manda el sitio, no la referencia.
+- **MapLibre con mosaicos de OpenFreeMap.** No piden llave ni cuenta y permiten usar los colores del sitio. A cambio, al acercarse a la sección el navegador se conecta a `tiles.openfreemap.org`, que recibe la IP de la visita; hay que considerarlo en el aviso de privacidad.
+- **MapLibre se descarga solo cuando la sección está a 300 px de aparecer.** Pesa unos 270 kB comprimido más su worker, y así no entra en el paquete inicial ni en el prerender.
+- **El estilo Positron se descarga y se recolorea en el navegador.** Los colores salen de los tokens de `@theme`; los que solo usa el mapa van en `@theme static` para que Tailwind no los quite.
+- **Si a los 15 segundos no hay calles dibujadas se muestra el respaldo.** Así también se cubren los mosaicos bloqueados, que MapLibre daría por cargados con el mapa vacío.
+- **El panel va pegado a la orilla entre 1024 y 1439 px, y alineado al contenido desde 1440 px.** Antes de ese ancho el mapa asomaba a la izquierda como una tira angosta. Los cortes se escriben en rem porque Tailwind no ordena bien los que mezclan px y rem.
+- **El horario vive en `site.js` por grupos de días.** De ahí salen el texto y `openingHoursSpecification`; el domingo va de 00:00 a 00:00, que es como se indica un día cerrado.
+- **La Universidad de Guadalajara se muestra junto a la licenciatura, no junto a "Odontopediatra".** La universidad de la especialidad sigue pendiente y juntas darían a entender que es la misma.
+- **Lo que no tiene respuesta no se publica en preguntas frecuentes, y los años de formación se omiten.** Un corchete ahí no le sirve a quien lee.
+- **El sitio le habla a la mamá o al papá.** El consultorio se enfoca en odontopediatría, así que los textos de `src/` reemplazan a los de `diseno/`; de ahí siguen vigentes el diseño y las medidas. Se usa "tu peque" para no repetir "hijo o hija".
+- **Se conserva "Odontología Integral" como lema.** Es parte del logo; el enfoque en niños va en títulos, descripciones y textos.
+- **Las indicaciones de urgencia van en la nota de cada motivo de /contacto.** Quien llega con dolor o un golpe las ve sin buscar.
+- **El inicio y /contacto comparten `LocationSection`.** Cambian solo el título, los datos y el color del panel. En el inicio el panel es blanco para que no se junte con el cierre, que es noche; sus enlaces y su foco son morados porque el aqua no contrasta sobre blanco.
+- **El cierre del inicio no repite dirección, horario ni teléfono.** Se ven justo arriba, en el panel del mapa.

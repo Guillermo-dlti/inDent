@@ -7,7 +7,7 @@ export default function ServicesSummary() {
     <section className="contenido flex flex-wrap gap-x-24 gap-y-12 py-32">
       <div className="min-w-0 flex-[1_1_320px]">
         <h2 className="mb-7 text-[clamp(42px,5vw,72px)] leading-none text-balance">
-          De una limpieza a una sonrisa nueva
+          Desde su primer diente
         </h2>
         <TextLink to="/servicios">Ver qué incluye cada uno</TextLink>
       </div>
