@@ -49,7 +49,7 @@ export default function AgeSection() {
           {tip}
         </p>
         <div className="mt-7 flex flex-wrap items-center justify-center gap-x-9 gap-y-6">
-          <p className="grid min-h-24 max-w-[20em] content-center rounded-[26px] rounded-br-[4px] bg-white px-[26px] py-5 text-left text-[20px] leading-[1.4] text-noche">
+          <p className="grid min-h-24 max-w-[calc(20em+52px)] content-center max-[330px]:min-h-38 max-[420px]:min-h-31 rounded-[26px] rounded-br-[4px] bg-white px-[26px] py-5 text-left text-[20px] leading-[1.4] text-noche">
             “{message}”
           </p>
           <div>
