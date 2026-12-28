@@ -7,6 +7,11 @@ export const telefonoInternacional =
 export const telefonoUrl =
   telefonoInternacional && `tel:${telefonoInternacional}`
 
+/** Enlace que abre WhatsApp con el mensaje ya escrito. */
+export function whatsappUrl(message) {
+  return `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(message)}`
+}
+
 /** Un renglón por grupo de días. */
 export const horarioTexto = site.horario?.map(({ dias, abre, cierra }) =>
   abre ? `${dias} de ${abre} a ${cierra}` : `${dias} cerrado`,

@@ -29,8 +29,3 @@ export const contactReasons = [
 ]
 
 export const defaultReason = contactReasons[0]
-
-/** Enlace que abre WhatsApp con el mensaje ya escrito. */
-export function whatsappUrl(number, message) {
-  return `https://wa.me/${number}?text=${encodeURIComponent(message)}`
-}

@@ -1,10 +1,6 @@
 import { useState } from 'react'
-import {
-  contactReasons,
-  defaultReason,
-  whatsappUrl,
-} from '../../data/contactReasons'
-import { telefonoUrl } from '../../data/contactInfo'
+import { contactReasons, defaultReason } from '../../data/contactReasons'
+import { telefonoUrl, whatsappUrl } from '../../data/contactInfo'
 import { site } from '../../data/site'
 import Button from './Button'
 
@@ -48,7 +44,7 @@ export default function MessageBuilder() {
           {site.whatsapp ? (
             <Button
               as="a"
-              href={whatsappUrl(site.whatsapp, selected.message)}
+              href={whatsappUrl(selected.message)}
               target="_blank"
               rel="noopener"
             >
