@@ -21,3 +21,6 @@
 - **El horario vive en `site.js` por grupos de días.** De ahí salen el texto y `openingHoursSpecification`; el domingo va de 00:00 a 00:00, que es como se indica un día cerrado.
 - **La Universidad de Guadalajara se muestra junto a la licenciatura, no junto a "Odontopediatra".** La universidad de la especialidad sigue pendiente y juntas darían a entender que es la misma.
 - **Lo que no tiene respuesta no se publica en preguntas frecuentes, y los años de formación se omiten.** Un corchete ahí no le sirve a quien lee.
+- **El sitio le habla a la mamá o al papá.** El consultorio se enfoca en odontopediatría, así que los textos de `src/` reemplazan a los de `diseno/`; de ahí siguen vigentes el diseño y las medidas. Se usa "tu peque" para no repetir "hijo o hija".
+- **Se conserva "Odontología Integral" como lema.** Es parte del logo; el enfoque en niños va en títulos, descripciones y textos.
+- **Las indicaciones de urgencia van en la nota de cada motivo de /contacto.** Quien llega con dolor o un golpe las ve sin buscar.
