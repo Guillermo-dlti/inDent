@@ -56,7 +56,7 @@ export default function Services() {
         </SplitSection>
       </main>
       <Closing
-        title="¿No sabes cuál necesitas? Escríbenos"
+        title="¿No sabes cuál necesitas? Llámanos"
         piece="aqua"
         pieceClassName="top-0 right-[5%] w-1/4 rotate-10"
       />

@@ -1,6 +1,6 @@
 # Plan de construcción
 
-Ocho etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y vuelve a `develop` con `--no-ff`. Al cerrar cada etapa pasan lint y build, y se compara contra `diseno/capturas`.
+Once etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y vuelve a `develop` con `--no-ff`. Al cerrar cada etapa pasan lint y build, y se compara contra `diseno/capturas`.
 
 ## 1. chore/configuracion
 **Objetivo:** que el proyecto compile cada página como HTML completo.
@@ -80,3 +80,30 @@ Ocho etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y vu
 - [x] Revisión de 360 a 1920 px, teclado, foco, contraste y movimiento reducido
 
 **Terminado cuando:** la punta de la pieza cae en las coordenadas en todos los anchos y los botones sirven aunque el mapa no cargue.
+
+## 9. feat/datos-reales
+**Objetivo:** mostrar los datos confirmados del consultorio y de la doctora.
+- [x] Consultorio, teléfono, horario, Instagram y estacionamiento, también en los datos estructurados
+- [x] Nombre, cédulas, formación e Instagram de la doctora
+- [x] Preguntas sin respuesta ocultas
+- [x] Llamar en lugar de WhatsApp mientras no haya número
+
+**Terminado cuando:** los datos se ven en todas las páginas y ningún texto visible promete WhatsApp.
+
+## 10. feat/enfoque-ninos
+**Objetivo:** que el sitio le hable a la mamá o al papá.
+- [ ] Textos del inicio y de la doctora
+- [ ] Seis servicios de odontopediatría y preguntas frecuentes
+- [ ] Motivos de contacto, con indicaciones de urgencia
+- [ ] Títulos y descripciones
+
+**Terminado cuando:** no quedan textos para pacientes adultos.
+
+## 11. feat/mapa-inicio
+**Objetivo:** que la ubicación también se vea en el inicio.
+- [ ] Archivos del mapa en `src/components/location`
+- [ ] Variante clara y panel corto en el inicio
+- [ ] Cierre del inicio sin datos repetidos
+- [ ] Revisión de todas las páginas de 360 a 1920 px
+
+**Terminado cuando:** el mapa funciona en las dos páginas y no entra en la carga inicial.
