@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<title>inDent, contacto: cepilla hasta su edad</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;500;600&family=Figtree:wght@400;500;600&display=swap">
+<style>
+body{margin:0;background:#2C0829}
+a{color:#A4D8D8}a:hover{color:#ffffff}
+a:focus-visible,button:focus-visible{outline:3px solid #6BB6B7;outline-offset:6px}
+.boton:hover{background:#A4D8D8!important;color:#2C0829}
+.fondo{transition:background .6s ease,color .6s ease}
+.zona{position:relative;max-width:940px;margin:40px auto 0;aspect-ratio:1000/500;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.zona:active{cursor:grabbing}
+.centro{position:absolute;left:19%;right:19%;bottom:3%;pointer-events:none}
+.dentro{margin:14px auto 0;font-size:21px;line-height:1.45;max-width:23em;min-height:2.9em}
+.fuera{display:none;margin:20px auto 0;font-size:20px;line-height:1.45;max-width:24em;min-height:4.35em}
+.diente{transition:fill .3s ease,fill-opacity .3s ease}
+.lleva{transition:transform .22s ease-out}
+.frota-a{animation:frota-a .38s ease 1}.frota-b{animation:frota-b .38s ease 1}
+@keyframes frota-a{25%{transform:translateX(-13px)}75%{transform:translateX(13px)}}
+@keyframes frota-b{25%{transform:translateX(-13px)}75%{transform:translateX(13px)}}
+.rango{position:absolute;opacity:0;pointer-events:none;left:0;bottom:0;width:100%;margin:0}
+.zona:focus-within{outline:3px solid currentColor;outline-offset:10px;border-radius:24px}
+.escribe{transition:background .4s ease,color .4s ease}.escribe:hover{opacity:.88}
+@media (max-width:760px){.dentro,.num{display:none}.fuera{display:block}.zona{margin:44px -14px 0}.centro{bottom:8%}}
+@media (prefers-reduced-motion: reduce){.fondo,.diente,.lleva,.escribe{transition:none}.frota-a,.frota-b{animation:none}}
+</style>
+</head>
+<body>
+<div style="position: relative; font-family: Figtree, sans-serif; background: #2C0829; color: #ffffff; font-size: 18px; line-height: 1.55; overflow: hidden">
+<header style="position: relative; z-index: 2; max-width: 1328px; margin: 0 auto; box-sizing: border-box; padding-left: 24px; padding-right: 24px; padding-top: 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px"><img src="../imagenes/logo-blanco.png" alt="inDent, Odontología Integral" style="width: 160px; height: auto; display: block"><nav aria-label="Principal" style="display: flex; flex-wrap: wrap; gap: 0 28px; font-weight: 500"><a href="#" style="color: #ffffff; text-decoration: none; padding: 11px 0; ">Inicio</a><a href="#" style="color: #ffffff; text-decoration: none; padding: 11px 0; ">Servicios</a><a href="#" style="color: #ffffff; text-decoration: none; padding: 11px 0; ">La doctora</a><a href="#" style="color: #ffffff; text-decoration: none; padding: 11px 0; box-shadow: inset 0 -2px 0 #6BB6B7">Contacto</a></nav></header>
+<main class="fondo" id="fondo">
+<div style="max-width: 1328px; margin: 0 auto; box-sizing: border-box; padding-left: 24px; padding-right: 24px; padding-top: 36px; padding-bottom: 48px; text-align: center">
+<h1 style="margin: 0 0 8px; font-family: Gabarito, sans-serif; font-weight: 500; letter-spacing: -0.025em; font-size: clamp(38px, 4.4vw, 62px); line-height: 1.02; text-wrap: balance">¿Cuántos años tiene tu peque?</h1>
+<p style="margin: 0; font-size: 20px">Cepilla los dientes hasta llegar a su edad.</p>
+<div id="zona" class="zona">
+<svg viewBox="0 0 1000 500" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible">
+<g id="dientes"></g>
+<g class="lleva" id="cepillo">
+<g id="frota">
+<g fill="#ffffff"><circle cx="-30" cy="-34" r="11"></circle><circle cx="-8" cy="-44" r="15"></circle><circle cx="17" cy="-36" r="12"></circle><circle cx="36" cy="-46" r="8"></circle><circle cx="-44" cy="-50" r="7"></circle></g>
+<g transform="translate(-34 -44) scale(0.92 -0.92)"><g fill="#ffffff" stroke="#C6A5CB" stroke-width="1.5"><rect x="6" y="0" width="13" height="30" rx="4"></rect><rect x="22" y="0" width="13" height="30" rx="4"></rect><rect x="38" y="0" width="13" height="30" rx="4"></rect><rect x="54" y="0" width="13" height="30" rx="4"></rect></g><path d="M0 34C0 28 4 26 9 26H70C88 26 96 36 116 38L192 42C204 43 210 49 210 56C210 64 203 69 192 68L108 62C90 61 82 52 66 52H12C4 52 0 47 0 41Z" id="mango"></path></g>
+</g></g>
+</svg>
+<div class="centro"><p aria-live="polite" style="margin: 0; font-family: Gabarito, sans-serif; font-weight: 500; letter-spacing: -0.025em; font-size: clamp(46px, 8.6vw, 124px); line-height: 0.95; letter-spacing: -0.04em; white-space: nowrap" id="edad"></p><p class="dentro dato"></p></div>
+<input type="range" class="rango" aria-label="Edad de tu peque" min="0" max="12" step="1" id="rango" value="4">
+</div>
+<p class="fuera dato"></p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 24px 36px; margin-top: 28px">
+<p id="mensaje" style="margin: 0; background: #ffffff; color: #2C0829; border-radius: 26px 26px 4px 26px; padding: 20px 26px; font-size: 20px; line-height: 1.4; max-width: 20em; text-align: left"></p>
+<div><a class="escribe" id="boton" target="_blank" rel="noopener" style="display: inline-block; text-decoration: none; font-weight: 600; font-size: 19px; padding: 17px 30px; border-radius: 999px">Mandárselo a la Dra. Gladys</a><p style="margin: 10px 0 0; font-size: 17px">Por WhatsApp, o llama al <a href="tel:+523338131280" style="color: inherit; font-weight: 600; white-space: nowrap">33 3813 1280</a></p></div>
+</div>
+</div>
+</main>
+<section aria-labelledby="urgencia" style="max-width: 1328px; margin: 0 auto; box-sizing: border-box; padding: 40px 24px 44px; display: flex; flex-wrap: wrap; gap: 12px 56px; align-items: baseline">
+<h2 id="urgencia" style="margin: 0; flex: 1 1 300px; font-family: Gabarito, sans-serif; font-weight: 500; letter-spacing: -0.025em; font-size: 30px; line-height: 1.1">¿Le duele o se golpeó un diente?</h2>
+<p style="margin: 0; flex: 2 1 320px; max-width: 44em; color: #E8D6EA">Llama de inmediato al <a href="tel:+523338131280" style="color: #ffffff; font-weight: 600; white-space: nowrap">33 3813 1280</a>. Si se le salió un diente permanente, guárdalo en leche y no lo talles. Si tiene fiebre, se le está hinchando la cara, se desmayó, vomita o no para de sangrar, no esperes la cita: ve a urgencias.</p>
+</section>
+</div>
+<script>
+const DATOS = [
+'Antes del primer diente también se limpia: pásale una gasa húmeda por las encías.',
+'Ya le toca su primera visita, aunque tenga poquitos dientes.',
+'Le están saliendo las muelas de leche. Cepíllaselas tú, mañana y noche.',
+'Ya tiene casi todos sus dientes de leche. En total son 20.',
+'Ya quiere cepillarse solito, pero todavía necesita que le ayudes.',
+'Falta poco para que se le afloje el primer diente.',
+'Le salen sus primeras muelas permanentes. Pregúntanos por los selladores.',
+'Está cambiando los dientes de enfrente.',
+'Ya casi completa sus dientes permanentes de enfrente.',
+'Buen momento para revisar cómo está mordiendo.',
+'Empieza a cambiar colmillos y muelas de leche.',
+'Le quedan pocos dientes de leche.',
+'Le salen sus segundas muelas permanentes.'];
+// Un color por etapa: 0-2, 3-5, 6-8 y 9-12 años.
+const FONDOS = ['#6BB6B7', '#D3B7D8', '#8A1F78', '#4A1F74'], MANGOS = ['#9C2482', '#9C2482', '#6BB6B7', '#C9489F'];
+const WHATSAPP = '523313427217';
+const $ = (id) => document.getElementById(id), NS = 'http://www.w3.org/2000/svg';
+// Elipse de 420 x 370 con centro en (500, 470); el 0 queda a 172 grados y el 12 a 8.
+const lugar = (n) => { const g = 172 - n * 164 / 12, a = g * Math.PI / 180; return [500 + 420 * Math.cos(a), 470 - 370 * Math.sin(a), 90 - g]; };
+const dientes = DATOS.map((_, n) => {
+  const [x, y, giro] = lugar(n), g = document.createElementNS(NS, 'g');
+  g.setAttribute('transform', `translate(${x} ${y}) rotate(${giro})`);
+  g.innerHTML = `<path class="diente" d="M-30 -40C-14 -48 14 -48 30 -40C40 -34 40 -8 36 14C33 34 26 42 14 42C8 42 5 38 0 38C-5 38 -8 42 -14 42C-26 42 -33 34 -36 14C-40 -8 -40 -34 -30 -40Z"></path><text class="num" transform="rotate(${-giro})" text-anchor="middle" dominant-baseline="central" font-family="Gabarito, sans-serif" font-weight="500" font-size="27">${n}</text>`;
+  $('dientes').append(g); return g;
+});
+let actual = -1, arrastra = false;
+function pon(i) {
+  if (i === actual) return; actual = i;
+  const etapa = Math.min(3, Math.floor(i / 3)), tinta = etapa < 2 ? '#2C0829' : '#ffffff';
+  const edad = i === 0 ? 'Bebé' : i === 1 ? '1 año' : `${i} años`;
+  const mensaje = i === 0 ? 'Hola, mi bebé todavía no cumple un año y quiero agendarle una cita.' : `Hola, mi peque tiene ${edad} y quiero agendarle una cita.`;
+  const [x, y, giro] = lugar(i);
+  $('fondo').style.background = FONDOS[etapa]; $('fondo').style.color = tinta;
+  $('edad').textContent = edad; document.querySelectorAll('.dato').forEach((p) => { p.textContent = DATOS[i]; });
+  $('mensaje').textContent = `“${mensaje}”`;
+  $('boton').href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(mensaje)}`;
+  $('boton').style.background = tinta; $('boton').style.color = etapa < 2 ? '#ffffff' : '#2C0829';
+  $('cepillo').style.transform = `translate(${x}px, ${y}px) rotate(${giro}deg)`;
+  $('frota').setAttribute('class', i % 2 ? 'frota-a' : 'frota-b'); $('mango').style.fill = MANGOS[etapa];
+  $('rango').value = i; $('rango').setAttribute('aria-valuetext', edad);
+  dientes.forEach((g, n) => { const limpio = n <= i, [d, t] = g.children;
+    d.style.fill = limpio ? '#ffffff' : tinta; d.style.fillOpacity = limpio ? 1 : 0.2; t.style.fill = limpio ? '#2C0829' : tinta; });
+}
+function desdePuntero(e) {
+  const r = $('zona').getBoundingClientRect(), x = (e.clientX - r.left) / r.width * 1000 - 500, y = 470 - (e.clientY - r.top) / r.height * 500;
+  const g = y <= 0 ? (x < 0 ? 180 : 0) : Math.atan2(y / 370, x / 420) * 180 / Math.PI;
+  pon(Math.max(0, Math.min(12, Math.round((172 - g) / 164 * 12))));
+}
+$('zona').addEventListener('pointerdown', (e) => { arrastra = true; $('zona').setPointerCapture(e.pointerId); desdePuntero(e); });
+$('zona').addEventListener('pointermove', (e) => { if (arrastra) desdePuntero(e); });
+['pointerup', 'pointercancel'].forEach((t) => $('zona').addEventListener(t, () => { arrastra = false; }));
+$('rango').addEventListener('input', (e) => pon(Number(e.target.value)));
+pon(4);
+</script>
+</body>
+</html>
