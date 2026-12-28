@@ -119,11 +119,11 @@ Trece etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y v
 
 ## 13. feat/contacto-interactivo
 **Objetivo:** que agendar empiece con la edad del peque y termine en WhatsApp.
-- [ ] Número de WhatsApp del consultorio
-- [ ] Datos, etiqueta y mensaje de las 13 edades
-- [ ] Arco de dientes y cepillo: con ratón, dedo, teclado y lector de pantalla
-- [ ] Franja con las indicaciones de urgencia
-- [ ] Reemplazo de los motivos de contacto
-- [ ] Revisión de las 13 edades y de 360 a 1920 px
+- [x] Número de WhatsApp del consultorio
+- [x] Datos, etiqueta y mensaje de las 13 edades
+- [x] Arco de dientes y cepillo: con ratón, dedo, teclado y lector de pantalla
+- [x] Franja con las indicaciones de urgencia
+- [x] Reemplazo de los motivos de contacto
+- [x] Revisión de las 13 edades y de 360 a 1920 px
 
 **Terminado cuando:** coincide con `diseno/referencia/contacto-edad.html` y cada edad abre WhatsApp con su mensaje.
