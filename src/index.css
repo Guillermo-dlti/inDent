@@ -119,8 +119,19 @@
 /* Franja oscura: texto blanco y foco aqua, que sobre claro no contrasta. */
 @utility franja-noche {
   --color-foco: var(--color-aqua);
+  --color-enlace: #fff;
+  --color-enlace-activo: var(--color-aqua-claro);
   background: var(--color-noche);
   color: #fff;
+}
+
+/* Panel claro sobre un fondo de color: enlaces y foco morados. */
+@utility franja-clara {
+  --color-foco: var(--color-morado);
+  --color-enlace: var(--color-morado);
+  --color-enlace-activo: var(--color-morado-oscuro);
+  background: #fff;
+  color: var(--color-noche);
 }
 
 /* Controles de MapLibre con el estilo del sitio. Su CSS llega después y sin

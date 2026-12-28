@@ -8,11 +8,12 @@ import LocationPanel from './LocationPanel'
 const LAYOUT =
   'relative bg-lila [--mapa-cubierto:0px] lg:[--mapa-cubierto:484px] min-[90rem]:[--mapa-cubierto:calc((100vw-1328px)/2+24px+500px)]'
 
-export default function LocationSection() {
+/** Mapa con su panel de datos. `panel` son las props de LocationPanel. */
+export default function LocationSection(panel) {
   return (
-    <section aria-labelledby="como-llegar" className={LAYOUT}>
+    <section aria-labelledby="ubicacion" className={LAYOUT}>
       <div className="min-[90rem]:contenido lg:pointer-events-none lg:relative lg:z-1">
-        <LocationPanel />
+        <LocationPanel {...panel} />
       </div>
       <LocationMap />
     </section>

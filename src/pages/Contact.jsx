@@ -24,7 +24,18 @@ export default function Contact() {
             <MessageBuilder />
           </div>
         </section>
-        <LocationSection />
+        <LocationSection
+          title="Cómo llegar"
+          fields={[
+            'consultorio',
+            'colonia',
+            'referencia',
+            'horario',
+            'telefono',
+            'instagram',
+            'estacionamiento',
+          ]}
+        />
       </main>
       <SimpleFooter />
     </>

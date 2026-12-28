@@ -66,7 +66,7 @@ export default function ContactDetails({ fields, className }) {
                 <a
                   href={href}
                   {...linkProps}
-                  className="text-inherit underline underline-offset-4 hover:text-inherit"
+                  className="text-(--color-enlace) underline underline-offset-4 hover:text-(--color-enlace)"
                 >
                   {value}
                 </a>
