@@ -34,3 +34,4 @@
 - **El globo del mensaje reserva el alto del texto más largo, el de "Bebé".** En celular queda un renglón más alto que en la referencia en casi todas las edades, y a cambio la página no brinca.
 - **El cepillo talla en cada cambio de edad.** En la referencia no lo hacía al saltar un número par de dientes.
 - **La descripción de /contacto para buscadores menciona WhatsApp.** Decía que las citas eran solo por teléfono.
+- **El último diente es "+12" y no una edad exacta.** Cada opción de `ages.js` trae su texto para el diente, el título y el lector de pantalla, porque el índice 13 no significa 13 años.

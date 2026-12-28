@@ -1,6 +1,6 @@
 # Plan de construcción
 
-Trece etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y vuelve a `develop` con `--no-ff`. Al cerrar cada etapa pasan lint y build, y se compara contra `diseno/capturas`.
+Catorce etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y vuelve a `develop` con `--no-ff`. Al cerrar cada etapa pasan lint y build, y se compara contra `diseno/capturas`.
 
 ## 1. chore/configuracion
 **Objetivo:** que el proyecto compile cada página como HTML completo.
@@ -127,3 +127,11 @@ Trece etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y v
 - [x] Revisión de las 13 edades y de 360 a 1920 px
 
 **Terminado cuando:** coincide con `diseno/referencia/contacto-edad.html` y cada edad abre WhatsApp con su mensaje.
+
+## 14. feat/mas-de-12
+**Objetivo:** que también encuentren su lugar los peques de más de 12 años.
+- [x] Opción "Más de 12", con su dato y su mensaje
+- [x] Catorce dientes en el mismo arco
+- [x] Revisión de las 14 opciones y de 360 a 1920 px
+
+**Terminado cuando:** coincide con `diseno/referencia/contacto-edad.html` y la sección mide lo mismo en las 14 opciones.

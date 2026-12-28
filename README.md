@@ -28,7 +28,7 @@ Todo lo que se ve entre [CORCHETES] falta. Se llena en `src/data`:
 - `education.js`: universidad de la especialidad y años (opcionales).
 - `photos.js`: fotos. Los archivos van en `src/assets`.
 
-En `/contacto`, la edad elegida arma el mensaje de WhatsApp; los datos y mensajes de cada edad están en `ages.js`. Si `whatsapp` fuera `null` en `site.js`, el botón llama al consultorio.
+En `/contacto`, la edad elegida arma el mensaje de WhatsApp; los textos de las 14 opciones (de 0 a 12 años y "+12") están en `ages.js`. Si `whatsapp` fuera `null` en `site.js`, el botón llama al consultorio.
 
 Las preguntas frecuentes sin respuesta no se muestran.
 
