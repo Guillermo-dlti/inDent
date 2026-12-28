@@ -41,7 +41,9 @@ export default function Doctor() {
             </div>
             <div className="relative z-1 -mb-30 min-w-0 flex-[1_1_340px]">
               <PhotoSlot
-                photo={photos.retratoDoctora}
+                photo={photos.doctoraRetrato}
+                loading="eager"
+                fetchPriority="high"
                 label="Retrato de la doctora"
                 className="aspect-5/6 bg-lila-medio"
               />
@@ -86,7 +88,7 @@ export default function Doctor() {
         <section aria-label="Fotos" className="flex flex-wrap bg-aqua">
           <div className="min-w-0 flex-[1.7_1_320px]">
             <PhotoSlot
-              photo={photos.doctoraConPaciente}
+              photo={photos.doctoraAbrazo}
               label="La doctora con un paciente"
               className="h-[clamp(280px,40vw,620px)] bg-aqua-foto"
             />
