@@ -1,4 +1,4 @@
-// Un dato por edad, de 0 a 12 años.
+// Un dato por opción: de 0 a 12 años y, al final, más de 12.
 const TIPS = [
   'Antes del primer diente también se limpia: pásale una gasa húmeda por las encías.',
   'Ya le toca su primera visita, aunque tenga poquitos dientes.',
@@ -13,22 +13,46 @@ const TIPS = [
   'Empieza a cambiar colmillos y muelas de leche.',
   'Le quedan pocos dientes de leche.',
   'Le salen sus segundas muelas permanentes.',
+  'Ya tiene casi todos sus dientes permanentes. Las muelas del juicio salen después.',
 ]
 
-function ageLabel(age) {
-  if (age === 0) return 'Bebé'
-  return age === 1 ? '1 año' : `${age} años`
+/** Textos de cada edad: el número en el diente y la edad completa. */
+function ageOption(age) {
+  const label = age === 1 ? '1 año' : `${age} años`
+  return {
+    tooth: String(age),
+    label,
+    spoken: label,
+    message: `Hola, mi peque tiene ${label} y quiero agendarle una cita.`,
+  }
 }
 
-/** El índice es la edad. `message` es lo que se manda por WhatsApp. */
-export const ages = TIPS.map((tip, age) => ({
-  label: ageLabel(age),
-  tip,
+const BABY = {
+  tooth: '0',
+  label: 'Bebé',
+  spoken: 'Bebé',
   message:
-    age === 0
-      ? 'Hola, mi bebé todavía no cumple un año y quiero agendarle una cita.'
-      : `Hola, mi peque tiene ${ageLabel(age)} y quiero agendarle una cita.`,
-}))
+    'Hola, mi bebé todavía no cumple un año y quiero agendarle una cita.',
+}
 
-export const MAX_AGE = ages.length - 1
-export const DEFAULT_AGE = 4
+const OVER_12 = {
+  tooth: '+12',
+  label: 'Más de 12',
+  spoken: 'Más de 12 años',
+  message: 'Hola, mi peque tiene más de 12 años y quiero agendarle una cita.',
+}
+
+/**
+ * Opciones del arco, en orden. El índice es la posición, no siempre la edad.
+ * `tooth` va en el diente, `label` en grande, `spoken` es para el lector de
+ * pantalla y `message` se manda por WhatsApp.
+ */
+export const ageOptions = TIPS.map((tip, index) => {
+  if (index === 0) return { ...BABY, tip }
+  if (index === TIPS.length - 1) return { ...OVER_12, tip }
+  return { ...ageOption(index), tip }
+})
+
+export const LAST_OPTION = ageOptions.length - 1
+/** 4 años. */
+export const DEFAULT_OPTION = 4
