@@ -38,3 +38,5 @@
 - **La foto del consultorio va en vertical (3/4) y mide 400 px de ancho como máximo.** El archivo es de 382 x 510 px; en el espacio 3/2 de la referencia se vería borrosa y recortada.
 - **"Tú sonríe, yo me encargo del resto" es texto y no imagen.** Reemplaza a "Detalle del consultorio" de la referencia. Los tres renglones son visuales; el lector de pantalla recibe la frase completa en un solo texto.
 - **Ninguna foto de pacientes entra al repositorio sin permiso de su familia.** El repositorio es público y lo que se sube queda en el historial aunque después se borre.
+- **El fondo de `doctora-guantes.webp` está extendido para dar aire alrededor de la doctora.** Es el mismo fondo liso; ella no cambia. La foto se acerca un poco (115%), menos entre 600 y 1023 px: hasta 679 px se cortaría la cabeza, y desde 680 px el espacio es angosto y se cortaría la mano. Por eso ahí también se recorre un poco el encuadre.
+- **La foto del abrazo se muestra completa.** Su espacio tiene la misma proporción que el archivo (36/25) en lugar de un alto fijo, y la frase de al lado iguala ese alto. El alto mínimo de la frase solo aplica en celular, donde va debajo.

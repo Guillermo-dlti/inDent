@@ -86,14 +86,14 @@ export default function Doctor() {
           </ul>
         </SplitSection>
         <section aria-label="Fotos" className="flex flex-wrap bg-aqua">
-          <div className="min-w-0 flex-[1.7_1_320px]">
+          <div className="min-w-0 flex-[1_1_320px]">
             <PhotoSlot
               photo={photos.doctoraAbrazo}
-              className="h-[clamp(280px,40vw,620px)] bg-aqua-foto"
+              className="aspect-[36/25] bg-aqua-foto"
             />
           </div>
           <div className="min-w-0 flex-[1_1_320px]">
-            <DoctorQuote className="h-[clamp(280px,40vw,620px)]" />
+            <DoctorQuote className="h-full min-h-70 sm:min-h-0" />
           </div>
         </section>
       </main>
