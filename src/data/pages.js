@@ -24,7 +24,7 @@ export const pages = {
     path: '/contacto',
     title: `Citas y ubicación | ${site.nombre}`,
     description:
-      'Agenda por teléfono una cita para tu peque con una odontopediatra en Guadalajara. Consulta el horario y cómo llegar.',
+      'Agenda por WhatsApp o teléfono una cita para tu peque con una odontopediatra en Guadalajara. Consulta el horario y cómo llegar.',
   },
   aviso: {
     path: '/aviso-de-privacidad',

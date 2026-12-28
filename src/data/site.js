@@ -45,8 +45,8 @@ export const site = {
   ],
   // Línea fija: no recibe WhatsApp.
   telefono: '33 3813 1280',
-  // Con lada de país y solo dígitos, por ejemplo 52 y los 10 números.
-  whatsapp: null,
+  // WhatsApp Business del consultorio, con lada de país y solo dígitos.
+  whatsapp: '523313427217',
   // Usuario sin @
   instagram: 'indent.mx',
   estacionamiento: 'En la calle, según disponibilidad',
