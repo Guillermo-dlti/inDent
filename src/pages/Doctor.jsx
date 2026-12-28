@@ -45,7 +45,6 @@ export default function Doctor() {
                 photo={photos.doctoraRetrato}
                 loading="eager"
                 fetchPriority="high"
-                label="Retrato de la doctora"
                 className="aspect-5/6 bg-lila-medio"
               />
               <Piece
@@ -90,7 +89,6 @@ export default function Doctor() {
           <div className="min-w-0 flex-[1.7_1_320px]">
             <PhotoSlot
               photo={photos.doctoraAbrazo}
-              label="La doctora con un paciente"
               className="h-[clamp(280px,40vw,620px)] bg-aqua-foto"
             />
           </div>

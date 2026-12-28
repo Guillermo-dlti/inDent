@@ -19,7 +19,6 @@ export default function OfficeIntro() {
           <div className="relative mx-auto max-w-[400px]">
             <PhotoSlot
               photo={photos.consultorio}
-              label="Foto del consultorio"
               className="aspect-3/4 bg-aqua-foto"
             />
             <Piece
