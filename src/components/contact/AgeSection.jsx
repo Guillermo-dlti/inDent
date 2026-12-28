@@ -45,7 +45,7 @@ export default function AgeSection() {
           </p>
         </ToothArc>
         {/* En celular el dato no cabe dentro del arco. Solo uno se muestra. */}
-        <p className="mx-auto mt-5 min-h-[4.35em] max-w-[24em] text-[20px] leading-[1.45] min-[761px]:hidden">
+        <p className="mx-auto mt-5 min-h-[4.35em] max-[325px]:min-h-[5.8em] max-w-[24em] text-[20px] leading-[1.45] min-[761px]:hidden">
           {tip}
         </p>
         <div className="mt-7 flex flex-wrap items-center justify-center gap-x-9 gap-y-6">
