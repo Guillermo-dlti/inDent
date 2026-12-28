@@ -101,9 +101,9 @@ Once etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y vu
 
 ## 11. feat/mapa-inicio
 **Objetivo:** que la ubicación también se vea en el inicio.
-- [ ] Archivos del mapa en `src/components/location`
-- [ ] Variante clara y panel corto en el inicio
-- [ ] Cierre del inicio sin datos repetidos
-- [ ] Revisión de todas las páginas de 360 a 1920 px
+- [x] Archivos del mapa en `src/components/location`
+- [x] Variante clara y panel corto en el inicio
+- [x] Cierre del inicio sin datos repetidos
+- [x] Revisión de todas las páginas de 360 a 1920 px
 
 **Terminado cuando:** el mapa funciona en las dos páginas y no entra en la carga inicial.

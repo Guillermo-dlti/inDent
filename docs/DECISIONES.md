@@ -24,3 +24,5 @@
 - **El sitio le habla a la mamá o al papá.** El consultorio se enfoca en odontopediatría, así que los textos de `src/` reemplazan a los de `diseno/`; de ahí siguen vigentes el diseño y las medidas. Se usa "tu peque" para no repetir "hijo o hija".
 - **Se conserva "Odontología Integral" como lema.** Es parte del logo; el enfoque en niños va en títulos, descripciones y textos.
 - **Las indicaciones de urgencia van en la nota de cada motivo de /contacto.** Quien llega con dolor o un golpe las ve sin buscar.
+- **El inicio y /contacto comparten `LocationSection`.** Cambian solo el título, los datos y el color del panel. En el inicio el panel es blanco para que no se junte con el cierre, que es noche; sus enlaces y su foco son morados porque el aqua no contrasta sobre blanco.
+- **El cierre del inicio no repite dirección, horario ni teléfono.** Se ven justo arriba, en el panel del mapa.

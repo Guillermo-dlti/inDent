@@ -30,6 +30,8 @@ Todo lo que se ve entre [CORCHETES] falta. Se llena en `src/data`:
 
 Mientras `whatsapp` sea `null`, el sitio invita a llamar por teléfono. Las preguntas frecuentes sin respuesta no se muestran.
 
+La dirección, el teléfono y el horario se cambian solo en `site.js`; de ahí los toman el mapa, los enlaces y los datos para buscadores.
+
 El texto del aviso de privacidad va en `src/pages/Privacy.jsx`.
 
 ## Publicar
