@@ -74,6 +74,15 @@
 }
 
 @layer base {
+  /* Alto del menú fijo, para que no tape las anclas ni el foco. */
+  html {
+    scroll-padding-top: 72px;
+
+    @media (width >= 40rem) {
+      scroll-padding-top: 88px;
+    }
+  }
+
   body {
     background: var(--color-noche);
   }
