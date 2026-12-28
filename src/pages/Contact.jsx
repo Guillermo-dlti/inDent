@@ -1,4 +1,4 @@
-import LocationSection from '../components/contact/LocationSection'
+import LocationSection from '../components/location/LocationSection'
 import SimpleFooter from '../components/layout/SimpleFooter'
 import MessageBuilder from '../components/ui/MessageBuilder'
 import Piece from '../components/ui/Piece'
