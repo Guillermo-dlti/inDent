@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ages, DEFAULT_AGE } from '../../data/ages'
+import { ageOptions, DEFAULT_OPTION } from '../../data/ages'
 import { telefonoUrl, whatsappUrl } from '../../data/contactInfo'
 import { site } from '../../data/site'
 import ToothArc from './ToothArc'
@@ -7,7 +7,7 @@ import ToothArc from './ToothArc'
 const DARK_INK = '[--tinta:var(--color-noche)] [--sobre-tinta:#fff]'
 const LIGHT_INK = '[--tinta:#fff] [--sobre-tinta:var(--color-noche)]'
 
-// Un color cada tres años: 0 a 2, 3 a 5, 6 a 8 y 9 a 12.
+// Un color cada tres años: 0 a 2, 3 a 5, 6 a 8 y 9 en adelante.
 const STAGES = [
   `bg-aqua ${DARK_INK} [--mango:var(--color-magenta)]`,
   `bg-lila-fuerte ${DARK_INK} [--mango:var(--color-magenta)]`,
@@ -17,9 +17,9 @@ const STAGES = [
 
 /** La edad elegida cambia el fondo, el dato y el mensaje para la doctora. */
 export default function AgeSection() {
-  const [age, setAge] = useState(DEFAULT_AGE)
-  const { label, tip, message } = ages[age]
-  const stage = STAGES[Math.min(STAGES.length - 1, Math.floor(age / 3))]
+  const [selected, setSelected] = useState(DEFAULT_OPTION)
+  const { label, tip, message } = ageOptions[selected]
+  const stage = STAGES[Math.min(STAGES.length - 1, Math.floor(selected / 3))]
 
   return (
     <section
@@ -36,7 +36,7 @@ export default function AgeSection() {
         <p className="text-[20px]">
           Cepilla los dientes hasta llegar a su edad.
         </p>
-        <ToothArc age={age} onChange={setAge}>
+        <ToothArc selected={selected} onChange={setSelected}>
           <p className="font-titulo text-[clamp(46px,8.6vw,124px)] leading-[0.95] font-medium tracking-[-0.04em] whitespace-nowrap">
             {label}
           </p>
@@ -45,7 +45,7 @@ export default function AgeSection() {
           </p>
         </ToothArc>
         {/* En celular el dato no cabe dentro del arco. Solo uno se muestra. */}
-        <p className="mx-auto mt-5 min-h-[4.35em] max-w-[24em] text-[20px] leading-[1.45] min-[761px]:hidden">
+        <p className="mx-auto mt-5 min-h-[4.35em] max-[325px]:min-h-[5.8em] max-w-[24em] text-[20px] leading-[1.45] min-[761px]:hidden">
           {tip}
         </p>
         <div className="mt-7 flex flex-wrap items-center justify-center gap-x-9 gap-y-6">

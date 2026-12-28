@@ -1,8 +1,14 @@
 import { useRef } from 'react'
-import { ages, MAX_AGE } from '../../data/ages'
-import { ageAt, ARC_HEIGHT, ARC_WIDTH, toothPlace } from './arcGeometry'
+import { ageOptions, LAST_OPTION } from '../../data/ages'
+import { optionAt, ARC_HEIGHT, ARC_WIDTH, toothPlace } from './arcGeometry'
 
-const TEETH = ages.map((_, age) => ({ age, ...toothPlace(age) }))
+const TEETH = ageOptions.map(({ tooth }, index) => ({
+  index,
+  text: tooth,
+  ...toothPlace(index),
+}))
+// Para que quepan los 14 dientes. El cepillo conserva su tamaño.
+const TOOTH_SCALE = 0.94
 const FOAM = [
   [-30, -34, 11],
   [-8, -44, 15],
@@ -16,18 +22,19 @@ const TOUCH_SLOP = 6
 
 /**
  * Arco de dientes que se cepilla hasta la edad. El control real es el `range`:
- * el dibujo solo lo mueve con el ratón o el dedo. `children` va al centro.
- * Usa los colores --tinta y --mango de la sección.
+ * el dibujo solo lo mueve con el ratón o el dedo. `selected` es el índice en
+ * ageOptions y `children` va al centro. Usa los colores --tinta y --mango de
+ * la sección.
  */
-export default function ToothArc({ age, onChange, children }) {
+export default function ToothArc({ selected, onChange, children }) {
   const range = useRef(null)
   const gesture = useRef(null)
-  const brush = toothPlace(age)
+  const brush = toothPlace(selected)
 
   function chooseAt({ currentTarget, clientX, clientY }) {
     const { left, top, width, height } = currentTarget.getBoundingClientRect()
     onChange(
-      ageAt(
+      optionAt(
         ((clientX - left) / width) * ARC_WIDTH,
         ((clientY - top) / height) * ARC_HEIGHT,
       ),
@@ -80,11 +87,11 @@ export default function ToothArc({ age, onChange, children }) {
         className="absolute inset-0 size-full overflow-visible"
       >
         {TEETH.map((tooth) => {
-          const clean = tooth.age <= age
+          const clean = tooth.index <= selected
           return (
             <g
-              key={tooth.age}
-              transform={`translate(${tooth.x} ${tooth.y}) rotate(${tooth.angle})`}
+              key={tooth.index}
+              transform={`translate(${tooth.x} ${tooth.y}) rotate(${tooth.angle}) scale(${TOOTH_SCALE})`}
             >
               <path
                 d="M-30 -40C-14 -48 14 -48 30 -40C40 -34 40 -8 36 14C33 34 26 42 14 42C8 42 5 38 0 38C-5 38 -8 42 -14 42C-26 42 -33 34 -36 14C-40 -8 -40 -34 -30 -40Z"
@@ -96,7 +103,7 @@ export default function ToothArc({ age, onChange, children }) {
                 dominantBaseline="central"
                 className={`font-titulo text-[27px] font-medium max-[761px]:hidden ${clean ? 'fill-noche' : 'fill-(--tinta)'}`}
               >
-                {tooth.age}
+                {tooth.text}
               </text>
             </g>
           )
@@ -108,7 +115,7 @@ export default function ToothArc({ age, onChange, children }) {
           className="transition-transform duration-220 ease-out motion-reduce:transition-none"
         >
           {/* Con `key` se vuelve a montar y talla en cada cambio de edad. */}
-          <g key={age} className="motion-safe:animate-frota">
+          <g key={selected} className="motion-safe:animate-frota">
             <g className="fill-white">
               {FOAM.map(([cx, cy, r]) => (
                 <circle key={cx} cx={cx} cy={cy} r={r} />
@@ -135,12 +142,12 @@ export default function ToothArc({ age, onChange, children }) {
         ref={range}
         type="range"
         min="0"
-        max={MAX_AGE}
+        max={LAST_OPTION}
         step="1"
-        value={age}
+        value={selected}
         onChange={(event) => onChange(Number(event.target.value))}
         aria-label="Edad de tu peque"
-        aria-valuetext={ages[age].label}
+        aria-valuetext={ageOptions[selected].spoken}
         className="pointer-events-none absolute inset-0 m-0 size-full scroll-my-4 opacity-0"
       />
     </div>

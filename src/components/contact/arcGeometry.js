@@ -1,4 +1,4 @@
-import { MAX_AGE } from '../../data/ages'
+import { LAST_OPTION } from '../../data/ages'
 
 // Medidas del dibujo: un viewBox de 1000 x 500 con los dientes sobre una elipse.
 export const ARC_WIDTH = 1000
@@ -12,9 +12,9 @@ const SWEEP = 164
 // Sin tantos decimales, el HTML prerenderizado y el navegador siempre coinciden.
 const round = (value) => Math.round(value * 100) / 100
 
-/** Centro y giro del diente de una edad. */
-export function toothPlace(age) {
-  const degrees = START - (age * SWEEP) / MAX_AGE
+/** Centro y giro del diente de una opción. */
+export function toothPlace(index) {
+  const degrees = START - (index * SWEEP) / LAST_OPTION
   const radians = (degrees * Math.PI) / 180
   return {
     x: round(CENTER.x + RADIUS.x * Math.cos(radians)),
@@ -23,14 +23,14 @@ export function toothPlace(age) {
   }
 }
 
-/** Edad más cercana a un punto del dibujo. */
-export function ageAt(x, y) {
+/** Opción más cercana a un punto del dibujo. */
+export function optionAt(x, y) {
   const dx = x - CENTER.x
   const dy = CENTER.y - y
   let degrees = dx < 0 ? 180 : 0
   if (dy > 0) {
     degrees = (Math.atan2(dy / RADIUS.y, dx / RADIUS.x) * 180) / Math.PI
   }
-  const age = Math.round(((START - degrees) / SWEEP) * MAX_AGE)
-  return Math.max(0, Math.min(MAX_AGE, age))
+  const index = Math.round(((START - degrees) / SWEEP) * LAST_OPTION)
+  return Math.max(0, Math.min(LAST_OPTION, index))
 }
