@@ -15,7 +15,8 @@ export default function DoctorIntro() {
       <div className="relative min-w-0 flex-[1.25_1_340px]">
         <PhotoSlot
           photo={photos.doctoraGuantes}
-          className="h-full min-h-[clamp(420px,52vw,760px)] bg-lila-medio"
+          className="h-full min-h-[clamp(420px,52vw,760px)] overflow-hidden bg-lila-medio"
+          imgClassName="origin-bottom scale-115 min-[680px]:max-lg:scale-100"
         />
         <Piece
           name="violeta"

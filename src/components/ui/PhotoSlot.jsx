@@ -2,6 +2,7 @@
 export default function PhotoSlot({
   photo,
   className,
+  imgClassName = '',
   loading = 'lazy',
   fetchPriority,
 }) {
@@ -11,7 +12,7 @@ export default function PhotoSlot({
         {...photo}
         loading={loading}
         fetchPriority={fetchPriority}
-        className="absolute inset-0 size-full object-cover"
+        className={`absolute inset-0 size-full object-cover ${imgClassName}`}
       />
     </div>
   )
