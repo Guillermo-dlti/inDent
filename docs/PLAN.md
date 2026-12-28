@@ -1,6 +1,6 @@
 # Plan de construcción
 
-Catorce etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y vuelve a `develop` con `--no-ff`. Al cerrar cada etapa pasan lint y build, y se compara contra `diseno/capturas`.
+Quince etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y vuelve a `develop` con `--no-ff`. Al cerrar cada etapa pasan lint y build, y se compara contra `diseno/capturas`.
 
 ## 1. chore/configuracion
 **Objetivo:** que el proyecto compile cada página como HTML completo.
@@ -135,3 +135,13 @@ Catorce etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y
 - [x] Revisión de las 14 opciones y de 360 a 1920 px
 
 **Terminado cuando:** coincide con `diseno/referencia/contacto-edad.html` y la sección mide lo mismo en las 14 opciones.
+
+## 15. feat/fotos
+**Objetivo:** que las familias conozcan a la doctora y el consultorio con fotos reales.
+- [ ] Cuatro fotos en `src/data/photos.js`, con su tamaño y su encuadre
+- [ ] Espacio vertical para la foto del consultorio
+- [ ] Frase de la doctora en lugar de "Detalle del consultorio"
+- [ ] Limpieza de lo que ya no se usa
+- [ ] Revisión de Inicio y La doctora de 360 a 1920 px
+
+**Terminado cuando:** ninguna cara sale cortada ni tapada y las páginas no brincan al cargar.
