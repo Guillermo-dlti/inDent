@@ -17,8 +17,11 @@
   --color-lila-medio: #cdb1d2;
   --color-lila-linea: #d3bbd7;
   --color-lila-linea-media: #c6a5cb;
-  --color-lila-borde: #9a7a9e;
+  --color-lila-fuerte: #d3b7d8;
   --color-magenta: #9c2482;
+  --color-magenta-oscuro: #8a1f78;
+  --color-rosa: #c9489f;
+  --color-violeta: #4a1f74;
   --color-morado: #7a1c71;
   --color-morado-oscuro: #4a0e44;
   --color-tinta-suave: #5c4560;
@@ -30,6 +33,7 @@
   --animate-llega-aqua: llega-aqua 1.7s cubic-bezier(0.16, 0.9, 0.2, 1);
   --animate-llega-lila: llega-lila 1.7s cubic-bezier(0.16, 0.9, 0.2, 1);
   --animate-cae-pin: cae-pin 0.7s cubic-bezier(0.3, 0, 0.3, 1) both;
+  --animate-frota: frota 0.38s ease;
 
   @keyframes llega-violeta {
     from {
@@ -49,6 +53,14 @@
   @keyframes llega-lila {
     from {
       transform: translate(80%, 42%) rotate(34deg);
+    }
+  }
+  @keyframes frota {
+    25% {
+      transform: translateX(-13px);
+    }
+    75% {
+      transform: translateX(13px);
     }
   }
   @keyframes cae-pin {

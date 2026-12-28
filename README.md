@@ -24,11 +24,13 @@ Abre http://localhost:5173.
 
 Todo lo que se ve entre [CORCHETES] falta. Se llena en `src/data`:
 
-- `site.js`: presentación de la doctora, WhatsApp, formas de pago y URL del sitio.
+- `site.js`: presentación de la doctora, formas de pago y URL del sitio.
 - `education.js`: universidad de la especialidad y años (opcionales).
 - `photos.js`: fotos. Los archivos van en `src/assets`.
 
-Mientras `whatsapp` sea `null`, el sitio invita a llamar por teléfono. Las preguntas frecuentes sin respuesta no se muestran.
+En `/contacto`, la edad elegida arma el mensaje de WhatsApp; los datos y mensajes de cada edad están en `ages.js`. Si `whatsapp` fuera `null` en `site.js`, el botón llama al consultorio.
+
+Las preguntas frecuentes sin respuesta no se muestran.
 
 La dirección, el teléfono y el horario se cambian solo en `site.js`; de ahí los toman el mapa, los enlaces y los datos para buscadores.
 

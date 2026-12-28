@@ -7,7 +7,7 @@
 - **Foco morado sobre fondos claros y aqua sobre noche.** La referencia usa aqua en todo, pero sobre blanco y lila no llega al contraste AA.
 - **Encabezado, `main` y pie separados.** En la referencia la portada queda fuera de `main` y el pie dentro; se reordenó sin cambiar cómo se ve.
 - **El movimiento de las piezas usa variables CSS (`--x`, `--y`).** El mouse solo cambia dos valores y React no vuelve a dibujar.
-- **Sin número de WhatsApp, /contacto invita a llamar.** El teléfono es una línea fija. El mensaje sirve de guía para la llamada, y al poner `whatsapp` en `site.js` vuelve solo el botón de WhatsApp. Los demás textos hablan de llamar.
+- **/contacto manda el mensaje por WhatsApp; el teléfono es para llamar.** El WhatsApp Business es un número distinto de la línea fija. Si `whatsapp` fuera `null` en `site.js`, el botón llama al consultorio y el mensaje sirve de guía para la llamada.
 - **robots.txt siempre permite rastrear.** Si se bloqueara, los buscadores no podrían leer el `noindex`.
 - **Canonical, sitemap, datos de Dentist e imagen para compartir necesitan `url`.** Con `url: null` se omiten, porque exigen direcciones completas y reales.
 - **`404.html` se genera al compilar y `vercel.json` publica `build/client` como sitio estático.** Así una dirección inexistente responde con la página 404 y código 404. Falta confirmarlo en Vercel.
@@ -23,7 +23,14 @@
 - **Lo que no tiene respuesta no se publica en preguntas frecuentes, y los años de formación se omiten.** Un corchete ahí no le sirve a quien lee.
 - **El sitio le habla a la mamá o al papá.** El consultorio se enfoca en odontopediatría, así que los textos de `src/` reemplazan a los de `diseno/`; de ahí siguen vigentes el diseño y las medidas. Se usa "tu peque" para no repetir "hijo o hija".
 - **Se conserva "Odontología Integral" como lema.** Es parte del logo; el enfoque en niños va en títulos, descripciones y textos.
-- **Las indicaciones de urgencia van en la nota de cada motivo de /contacto.** Quien llega con dolor o un golpe las ve sin buscar.
+- **Las indicaciones de urgencia van en una franja propia de /contacto.** Antes estaban en la nota de cada motivo y había que elegirlo; ahora se ven siempre y completas.
 - **El inicio y /contacto comparten `LocationSection`.** Cambian solo el título, los datos y el color del panel. En el inicio el panel es blanco para que no se junte con el cierre, que es noche; sus enlaces y su foco son morados porque el aqua no contrasta sobre blanco.
 - **El cierre del inicio no repite dirección, horario ni teléfono.** Se ven justo arriba, en el panel del mapa.
 - **El menú es fijo solo con CSS (`position: sticky` y `top` negativo).** Al bajar se esconde la fila del logo en celular y parte del margen en pantallas grandes, sin JavaScript de scroll. Reemplaza al encabezado de la referencia.
+- **La parte de arriba de /contacto sigue a `contacto-edad.html`.** Reemplaza a los motivos de contacto y a la pieza lila de esa sección. El arco de dientes y el cepillo son la única excepción a que las piezas del logo sean el único adorno.
+- **El control de la edad es un `range` real, invisible sobre el arco.** El lector de pantalla anuncia el cambio por `aria-valuetext`; no hay `aria-live`, para que no se repita. Al soltar el ratón o el dedo recibe el foco, como un control nativo.
+- **Con el dedo, la edad cambia al tocar o al arrastrar de lado.** En la referencia cambiaba desde el primer contacto, así que bajar la página sobre el arco también movía el cepillo.
+- **El contorno del foco va más pegado al arco en celular.** A 10 px, como en la referencia, se salía de la pantalla.
+- **El globo del mensaje reserva el alto del texto más largo, el de "Bebé".** En celular queda un renglón más alto que en la referencia en casi todas las edades, y a cambio la página no brinca.
+- **El cepillo talla en cada cambio de edad.** En la referencia no lo hacía al saltar un número par de dientes.
+- **La descripción de /contacto para buscadores menciona WhatsApp.** Decía que las citas eran solo por teléfono.
