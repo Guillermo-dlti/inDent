@@ -3,6 +3,7 @@ import logo from '../../assets/logo-blanco.png'
 import { site } from '../../data/site'
 
 const LINKS = [
+  { to: '/', label: 'Inicio', end: true },
   { to: '/servicios', label: 'Servicios' },
   { to: '/doctora', label: 'La doctora' },
   { to: '/contacto', label: 'Contacto' },
@@ -22,10 +23,11 @@ export default function Header() {
           />
         </Link>
         <nav aria-label="Principal" className="flex flex-wrap gap-x-8 font-medium">
-          {LINKS.map(({ to, label }) => (
+          {LINKS.map(({ to, label, end }) => (
             <NavLink
               key={to}
               to={to}
+              end={end}
               className="py-[11px] text-white hover:text-aqua-claro aria-[current=page]:shadow-[inset_0_-2px_0_var(--color-aqua)]"
             >
               {label}
