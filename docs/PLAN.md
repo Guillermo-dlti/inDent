@@ -130,8 +130,8 @@ Catorce etapas, una rama por etapa, en este orden. Cada rama sale de `develop` y
 
 ## 14. feat/mas-de-12
 **Objetivo:** que también encuentren su lugar los peques de más de 12 años.
-- [ ] Opción "Más de 12", con su dato y su mensaje
-- [ ] Catorce dientes en el mismo arco
-- [ ] Revisión de las 14 opciones y de 360 a 1920 px
+- [x] Opción "Más de 12", con su dato y su mensaje
+- [x] Catorce dientes en el mismo arco
+- [x] Revisión de las 14 opciones y de 360 a 1920 px
 
 **Terminado cuando:** coincide con `diseno/referencia/contacto-edad.html` y la sección mide lo mismo en las 14 opciones.
