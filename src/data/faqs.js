@@ -1,10 +1,14 @@
-import { oPendiente, site } from './site'
+import { site } from './site'
 
-export const faqs = [
+const horario = site.horario
+  .filter(({ abre }) => abre)
+  .map(({ dias, abre, cierra }) => `${dias.toLowerCase()} de ${abre} a ${cierra}`)
+  .join(' y ')
+
+const all = [
   {
     question: '¿Cómo agendo una cita?',
-    answer:
-      'Escríbenos por WhatsApp y dinos qué necesitas. Te confirmamos el día y la hora por ahí mismo.',
+    answer: `Llámanos al ${site.telefono} en el horario del consultorio: ${horario}.`,
   },
   {
     question: '¿Cuánto cuesta?',
@@ -18,10 +22,13 @@ export const faqs = [
   },
   {
     question: '¿Qué formas de pago aceptan?',
-    answer: oPendiente(site.formasDePago, 'FORMAS DE PAGO'),
+    answer: site.formasDePago,
   },
   {
     question: '¿Atienden niños?',
-    answer: oPendiente(site.atencionNinos, 'POR CONFIRMAR'),
+    answer: site.atencionNinos,
   },
 ]
+
+/** Una pregunta sin respuesta (null) no se publica. */
+export const faqs = all.filter(({ answer }) => answer)

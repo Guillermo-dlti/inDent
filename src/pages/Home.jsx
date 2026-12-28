@@ -23,7 +23,7 @@ export default function Home() {
         <OfficeIntro />
       </main>
       <Closing
-        title="Agenda tu cita por WhatsApp"
+        title="Agenda su cita"
         piece="magenta"
         pieceClassName="top-[-24%] right-[-8%] w-[46%] -rotate-16"
       />

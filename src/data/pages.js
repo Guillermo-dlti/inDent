@@ -24,7 +24,7 @@ export const pages = {
     path: '/contacto',
     title: `Contacto | ${site.nombre}`,
     description:
-      'Dinos qué te trae por aquí y agenda tu cita por WhatsApp. Consulta también cómo llegar.',
+      'Dinos qué te trae por aquí y agenda tu cita por teléfono. Consulta también cómo llegar.',
   },
   aviso: {
     path: '/aviso-de-privacidad',

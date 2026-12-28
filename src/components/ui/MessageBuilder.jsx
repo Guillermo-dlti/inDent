@@ -4,10 +4,14 @@ import {
   defaultReason,
   whatsappUrl,
 } from '../../data/contactReasons'
+import { telefonoUrl } from '../../data/contactInfo'
 import { site } from '../../data/site'
 import Button from './Button'
 
-/** El motivo elegido arma el mensaje que se envía por WhatsApp. */
+/**
+ * El motivo elegido arma el mensaje: se envía por WhatsApp o, si no hay número,
+ * sirve de guía para la llamada.
+ */
 export default function MessageBuilder() {
   const [selected, setSelected] = useState(defaultReason)
 
@@ -32,7 +36,9 @@ export default function MessageBuilder() {
       </div>
       <div className="max-w-[700px] min-w-0 flex-[1.35_1_340px]">
         <div className="rounded-[36px] rounded-bl-[4px] bg-white p-[clamp(28px,3.4vw,48px)] text-noche [--color-foco:var(--color-morado)]">
-          <p className="mb-3 font-semibold text-morado">Tu mensaje</p>
+          <p className="mb-3 font-semibold text-morado">
+            {site.whatsapp ? 'Tu mensaje' : 'Qué decir al llamar'}
+          </p>
           <p
             aria-live="polite"
             className="mb-8 min-h-[4.05em] text-[clamp(23px,2.1vw,30px)] leading-[1.35]"
@@ -49,12 +55,9 @@ export default function MessageBuilder() {
               Enviar por WhatsApp
             </Button>
           ) : (
-            <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
-              <Button type="button" disabled aria-describedby="sin-numero">
-                Enviar por WhatsApp
-              </Button>
-              <span id="sin-numero">Número pendiente</span>
-            </div>
+            <Button as="a" href={telefonoUrl}>
+              Llamar al {site.telefono}
+            </Button>
           )}
         </div>
         <p
