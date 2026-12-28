@@ -1,3 +1,4 @@
+import DoctorQuote from '../components/doctor/DoctorQuote'
 import Closing from '../components/layout/Closing'
 import PhotoSlot from '../components/ui/PhotoSlot'
 import Piece from '../components/ui/Piece'
@@ -94,11 +95,7 @@ export default function Doctor() {
             />
           </div>
           <div className="min-w-0 flex-[1_1_320px]">
-            <PhotoSlot
-              photo={photos.detalleConsultorio}
-              label="Detalle del consultorio"
-              className="h-[clamp(280px,40vw,620px)] bg-aqua-foto-medio"
-            />
+            <DoctorQuote className="h-[clamp(280px,40vw,620px)]" />
           </div>
         </section>
       </main>

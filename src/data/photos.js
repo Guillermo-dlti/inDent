@@ -33,5 +33,4 @@ export const photos = {
     height: 815,
     style: { objectPosition: '70% 50%' },
   },
-  detalleConsultorio: null,
 }
