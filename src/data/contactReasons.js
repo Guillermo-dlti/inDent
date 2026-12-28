@@ -1,33 +1,34 @@
 export const contactReasons = [
   {
-    title: 'Me duele una muela',
-    message: 'Hola, me duele una muela y quisiera una cita lo antes posible.',
-    note: 'Dinos también desde cuándo te duele. Si tienes fiebre o se te está hinchando la cara, no esperes la cita: ve a urgencias.',
+    title: 'Es su primera visita',
+    message: 'Hola, quiero agendar la primera visita de mi peque al dentista.',
+    note: 'Dinos su edad y si ya le salieron dientes. Si algo te preocupa, cuéntanoslo también.',
   },
   {
-    title: 'Quiero una limpieza',
-    message: 'Hola, quiero agendar una limpieza dental.',
-    note: 'Dinos qué días te acomodan y te proponemos un horario.',
+    title: 'Le toca limpieza',
+    message: 'Hola, quiero agendar una limpieza dental para mi peque.',
+    note: 'Dinos su edad y qué días les acomodan, y te proponemos un horario.',
   },
   {
-    title: 'Quiero mejorar mi sonrisa',
-    message: 'Hola, me gustaría una valoración para mejorar mi sonrisa.',
-    note: 'Cuéntanos qué te gustaría cambiar: el color, la forma o la posición.',
-  },
-  {
-    title: 'Hace mucho que no voy',
-    message: 'Hola, hace tiempo que no voy al dentista y quiero una revisión.',
-    note: 'No te vamos a regañar. Empezamos con una revisión y vamos por partes.',
-  },
-  {
-    title: 'Me da miedo el dentista',
+    title: 'Le duele una muela',
     message:
-      'Hola, me pone nervioso ir al dentista. ¿Puedo ir primero a platicar?',
-    note: 'Es muy común, y nos ayuda saberlo desde antes para ir a tu ritmo.',
+      'Hola, a mi peque le duele una muela y quisiera una cita lo antes posible.',
+    note: 'Dinos también desde cuándo le duele. Si tiene fiebre o se le está hinchando la cara, no esperes la cita: ve a urgencias.',
+  },
+  {
+    title: 'Se golpeó un diente',
+    message: 'Hola, mi peque se golpeó un diente y necesito que lo revisen.',
+    note: 'Llama de inmediato. Si se desmayó, vomita o no para de sangrar, ve a urgencias. Si se le salió un diente permanente, guárdalo en leche y no lo talles.',
+  },
+  {
+    title: 'Le da miedo el dentista',
+    message:
+      'Hola, a mi peque le da miedo el dentista. ¿Cómo podemos preparar su visita?',
+    note: 'Es muy común, y nos ayuda saberlo desde antes para ir a su ritmo. Cuéntanos qué es lo que más le asusta.',
   },
 ]
 
-export const defaultReason = contactReasons[1]
+export const defaultReason = contactReasons[0]
 
 /** Enlace que abre WhatsApp con el mensaje ya escrito. */
 export function whatsappUrl(number, message) {
