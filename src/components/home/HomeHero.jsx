@@ -25,8 +25,9 @@ export default function HomeHero() {
     >
       <div className="contenido flex flex-wrap items-center gap-y-6 pt-5 pb-18">
         <div className="relative z-1 min-w-0 flex-[1_1_340px]">
-          <h1 className="mb-7 text-[clamp(54px,7.3vw,106px)] leading-[0.95] tracking-[-0.028em]">
-            El dentista al que sí quieren volver
+          <h1 className="mb-7 text-[clamp(48px,7vw,92px)] leading-[0.95] tracking-[-0.028em]">
+            Tú sonríe, <br />
+            yo me encargo del&nbsp;resto
           </h1>
           <p className="mb-9 max-w-[22em] text-[21px] leading-normal text-lila-texto">
             Odontopediatría en Guadalajara con la Dra. Gladys de la Torre, para
